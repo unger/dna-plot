@@ -507,8 +507,10 @@
     });
     boldShown.forEach(function (sp) { matched[sp.name] = []; });
     var shown = sortSpecies(speciesList.filter(function (sp) { return matched[sp.name]; }).concat(boldShown), matched);
+    var ownCount = shown.filter(function (sp) { return !sp.boldOnly; }).length;
     countEl.textContent =
       "(" + shown.length + (shown.length === 1 ? " art" : " arter") +
+      (ownCount !== shown.length ? " · " + ownCount + " egna" : "") +
       " · " + list.length + (list.length === 1 ? " individ)" : " individer)");
 
     if (!shown.length) {
