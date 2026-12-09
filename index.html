@@ -451,7 +451,9 @@
     { key: "sci", label: "Latinskt", dir: 1, val: function (sp) { return sp.name.toLowerCase(); } },
     { key: "common", label: "Svenskt", dir: 1, val: function (sp) { return commonName(sp).toLowerCase() || null; } },
     { key: "count", label: "Antal individer", dir: -1, val: function (sp, n) { return n; } },
-    { key: "spread", label: "Spridning", dir: -1, val: function (sp) { var s = intraSpread(sp); return s ? s.max : null; } }
+    { key: "spread", label: "Spridning", dir: -1, val: function (sp) { var s = intraSpread(sp); return s ? s.max : null; } },
+    { key: "bins", label: "Antal BIN", dir: -1, val: function (sp) { return binCount(sp); } },
+    { key: "ownbins", label: "Egna BIN", dir: -1, val: function (sp) { var b = speciesBinCounts(sp); return b ? b.own : null; } }
   ];
   var sortState = null;
 
@@ -536,7 +538,7 @@
           '<span class="common">' + esc(common) + '</span>' +
         '</span>' +
         '<span class="li-meta"><strong>' + n + (n !== total ? " av " + total : "") + "</strong> " +
-          (total === 1 ? "individ" : "individer") + spreadHtml(sp) + '</span>';
+          (total === 1 ? "individ" : "individer") + spreadHtml(sp) + binsHtml(sp) + '</span>';
       li.addEventListener("click", function () { goSpecies(sp); });
       ul.appendChild(li);
     });
@@ -586,6 +588,25 @@
     }
     return (spreadCache[sp.slug] = res);
   }
+  // BINs of a species (ref/species.js): the BOLD BINs its name is used in plus the BINs the own
+  // individuals were placed in (own_bins; "" = no BIN, not counted). null when BOLD has nothing on it.
+  function speciesBinCounts(sp) {
+    var info = window.DNA_REF_SPECIES && window.DNA_REF_SPECIES[sp.name];
+    if (!info || !info.bins) return null;
+    var all = {}, own = Object.keys(info.own_bins || {}).filter(Boolean);
+    info.bins.forEach(function (b) { all[b.bin] = 1; });
+    own.forEach(function (b) { all[b] = 1; });
+    return { total: Object.keys(all).length, own: own.length };
+  }
+
+  function binCount(sp) { var b = speciesBinCounts(sp); return b ? b.total : null; }
+
+  function binsHtml(sp) {
+    var b = speciesBinCounts(sp);
+    return '<span class="spread" title="BIN:ar som namnet används i på BOLD plus de dina individer hamnar i; \'egna\' = antal olika BIN:ar för dina individer">' +
+      (b ? b.total + (b.total === 1 ? " BIN" : " BIN:ar") + " · egna i " + b.own : "BIN —") + "</span>";
+  }
+
   function spreadHtml(sp) {
     var s = intraSpread(sp);
     if (!s) return '<span class="spread">spridning —</span>';
