@@ -249,6 +249,9 @@ def build_one(spec_seq, spec, seqs, groups, R, k, sus=None):
             "species": unnamed(g["species"]), "bins": unnamed(g["bins"]),
             "countries": unnamed(g["countries"]), "suspicious": g["suspicious"],
         })
+    # Each neighbour's sequence in the specimen's frame (N = gap / missing), for the compare page
+    for j in range(len(nb)):
+        nb[j]["seq"] = "".join("ACGTN"[min(c, 4)] for c in A[j + 1])
     out = {"reference_sequences": len(seqs), "k": len(nb), "neighbours": nb, "dist": D.tolist()}
     if sus and nb:
         out["sus_ident"] = {}  # id -> % identity to this specimen

@@ -281,6 +281,8 @@
     border-radius: 6px; padding: 5px 10px; font-size: 13px; cursor: pointer;
   }
   .cmp-btn:hover { background: var(--accent-soft); }
+  a.cmp-btn { text-decoration: none; display: inline-block; }
+  ul.refrows a.cmp-btn { padding: 2px 8px; font-size: 12px; margin-left: 8px; white-space: nowrap; }
 
   /* Compare view */
   .cmp-summary { margin-bottom: 8px; }
@@ -843,10 +845,31 @@
     });
   }
 
+  function boldFieldsHtml(r) {
+    var nb = r.__nb;
+    function row(k, v) { return v ? "<dt>" + k + "</dt><dd>" + v + "</dd>" : ""; }
+    function list(c) { return Object.keys(c).map(function (k) { return k === "" ? "okänd" : esc(k); }).join(", "); }
+    return '<dl class="fields">' + row("Art", list(nb.species)) + row("BIN", list(nb.bins)) + row("Land", list(nb.countries)) +
+      row("Poster", nb.n + (nb.n === 1 ? " post" : " poster") + " med denna sekvens") +
+      "<dt>BOLD</dt><dd>" + nb.ids.map(function (id) {
+        id = id.split(".")[0];
+        return '<a href="https://portal.boldsystems.org/record/' + encodeURIComponent(id) + '" target="_blank" rel="noopener">' + esc(id) + " ↗</a>";
+      }).join(", ") + (nb.n > nb.ids.length ? " …" : "") + "</dd></dl>";
+  }
+
   function renderCompare(a, b) {
+    var anyBold = !!(a.__bold || b.__bold); // BOLD sequences sit in one individual's frame: no swapping partners
+    function colHtml(r, side, word) {
+      return "<h3>" + esc(r["Vetenskapligt namn"] || "—") + "</h3>" +
+        '<div class="subtitle">' + esc(r["Artnamn"] || "") + "</div>" +
+        (r.__bold ? "" : '<button class="open-detail" id="open' + side + '">Öppna detaljsida →</button>') +
+        (r["COI"] ? '<button class="copy-btn" id="copy' + side + '">Kopiera COI</button>' : "") +
+        (r.__bold ? boldFieldsHtml(r) : fieldsHtml(r)) +
+        (anyBold ? "" : "<h4>Byt " + word + " – närmast lika</h4>" + '<div id="sim' + side + '"></div>');
+    }
     var id = coiIdentity(a["COI"] || "", b["COI"] || "");
     view.innerHTML =
-      '<button class="back" id="back">&larr; Tillbaka till listan</button>' +
+      '<button class="back" id="back">&larr; ' + (anyBold ? "Tillbaka till individen" : "Tillbaka till listan") + '</button>' +
       '<div class="card">' +
         "<h2>Jämförelse</h2>" +
         '<div class="cmp-summary">' +
@@ -861,41 +884,28 @@
         "</div>" +
         '<div class="align-wrap"><pre class="align">' + alignHtml(a["COI"] || "", b["COI"] || "") + "</pre></div>" +
         '<div class="compare-cols">' +
-          '<div class="col">' +
-            "<h3>" + esc(a["Vetenskapligt namn"] || "—") + "</h3>" +
-            '<div class="subtitle">' + esc(a["Artnamn"] || "") + "</div>" +
-            '<button class="open-detail" id="openA">Öppna detaljsida →</button>' +
-            (a["COI"] ? '<button class="copy-btn" id="copyA">Kopiera COI</button>' : "") +
-            fieldsHtml(a) +
-            "<h4>Byt vänster – närmast lika</h4>" +
-            '<div id="simA"></div>' +
-          "</div>" +
-          '<div class="col">' +
-            "<h3>" + esc(b["Vetenskapligt namn"] || "—") + "</h3>" +
-            '<div class="subtitle">' + esc(b["Artnamn"] || "") + "</div>" +
-            '<button class="open-detail" id="openB">Öppna detaljsida →</button>' +
-            (b["COI"] ? '<button class="copy-btn" id="copyB">Kopiera COI</button>' : "") +
-            fieldsHtml(b) +
-            "<h4>Byt höger – närmast lika</h4>" +
-            '<div id="simB"></div>' +
-          "</div>" +
+          '<div class="col">' + colHtml(a, "A", "vänster") + "</div>" +
+          '<div class="col">' + colHtml(b, "B", "höger") + "</div>" +
         "</div>" +
       "</div>";
 
-    document.getElementById("back").addEventListener("click", goList);
-    document.getElementById("openA").addEventListener("click", function () { goDetail(a); });
-    document.getElementById("openB").addEventListener("click", function () { goDetail(b); });
+    var ownSide = a.__bold ? b : a;
+    document.getElementById("back").addEventListener("click", anyBold && !ownSide.__bold ? function () { goDetail(ownSide); } : goList);
+    if (!a.__bold) document.getElementById("openA").addEventListener("click", function () { goDetail(a); });
+    if (!b.__bold) document.getElementById("openB").addEventListener("click", function () { goDetail(b); });
     wireCopy(document.getElementById("copyA"), a["COI"] || "", "Kopiera COI");
     wireCopy(document.getElementById("copyB"), b["COI"] || "", "Kopiera COI");
 
-    makeSimilarList(document.getElementById("simA"), a, {
-      exclude: b,
-      onRowClick: function (o) { goCompare(o, b); }
-    });
-    makeSimilarList(document.getElementById("simB"), b, {
-      exclude: a,
-      onRowClick: function (o) { goCompare(a, o); }
-    });
+    if (!anyBold) {
+      makeSimilarList(document.getElementById("simA"), a, {
+        exclude: b,
+        onRowClick: function (o) { goCompare(o, b); }
+      });
+      makeSimilarList(document.getElementById("simB"), b, {
+        exclude: a,
+        onRowClick: function (o) { goCompare(a, o); }
+      });
+    }
 
     window.scrollTo(0, 0);
   }
@@ -2172,7 +2182,9 @@
 
   // One row of a list of reference sequences (a group of identical ones, or a single one): species,
   // BINs and countries, difference, and either the BOLD link or "Visa alla" with every sequence behind it.
-  function refRowHtml(nb, noDiff, dot, attrs) {
+  function refRowHtml(nb, noDiff, dot, attrs, cmpHref) {
+    // cmpHref(member) -> hash of a comparison with that BOLD sequence (individual page only)
+    function cmpLink(m) { return cmpHref ? '<a class="cmp-btn" href="' + cmpHref(m) + '">Jämför</a>' : ""; }
     return "<li " + attrs + '><span class="li-main"><span class="sci">' +
       (dot ? '<span class="sw-dot" style="background:' + dot + '"></span>' : "") + refTop(nb.species, 2) + "</span>" +
       '<span class="common">' + refTop(nb.bins, 2) + " · " + refTop(nb.countries, 3) +
@@ -2182,14 +2194,14 @@
         nb.variants > 1 ? nb.variants + " sekvenser" : "",
         nb.n > 1 ? "" : '<a class="bold-link" target="_blank" rel="noopener" href="https://portal.boldsystems.org/record/' +
           encodeURIComponent(nb.ids[0].split(".")[0]) + '">BOLD →</a>'
-      ].filter(Boolean).join(" · ") + "</span>" +
+      ].filter(Boolean).join(" · ") + cmpLink(nb.members ? nb.members[0] : nb) + "</span>" +
       (nb.n > 1 ? '<div class="members" hidden>' + nb.members.map(function (x) {
         return "<div><span>" + refTop(x.species, 2) + ' <span class="m-meta">' + refTop(x.bins, 2) + " · " + refTop(x.countries, 3) + "</span></span>" +
           '<span class="m-meta">' + (noDiff ? "" : x.identity.toFixed(2) + " % · ") +
           x.ids.slice(0, 5).map(function (id) {
             return '<a class="bold-link" target="_blank" rel="noopener" href="https://portal.boldsystems.org/record/' +
               encodeURIComponent(id.split(".")[0]) + '">' + esc(id.split(".")[0]) + " →</a>";
-          }).join(" ") + "</span></div>";
+          }).join(" ") + cmpLink(x) + "</span></div>";
       }).join("") + "</div>" : "") + "</li>";
   }
   function refWireExpand(root) {
@@ -2215,7 +2227,7 @@
         box.innerHTML = '<div class="seq-header"><h3>Närmaste sekvenserna i BOLD</h3>' +
           '<a class="tree-link" href="' + refHash(rec) + '">Plotta →</a></div>' +
           '<ul class="list species-rows refrows">' + groups.slice(0, shown).map(function (nb) {
-            return refRowHtml(nb, false, "", "");
+            return refRowHtml(nb, false, "", "", function (m) { return boldCompareHash(rec, ref, m); });
           }).join("") + "</ul>" +
           (groups.length > shown ? '<button class="sort-btn" id="ind-ref-more">Visa fler (' + (groups.length - shown) + ")</button>" : "") +
           refSusHtml(ref);
@@ -3399,6 +3411,29 @@
   }
   function goSpecies(sp, others) { setHash(speciesHash(sp, others).slice(1)); }
   function goDetail(rec) { setHash("/i/" + encodeURIComponent(rec.__slug)); }
+  // A BOLD sequence as a comparison partner: "~<ref hash>.<neighbour no>" (the sequence is stored in
+  // that individual's frame in ref/<hash>.js), so it lines up with the individual it came from.
+  function boldCompareHash(rec, ref, nb) {
+    return "#/c/" + encodeURIComponent(rec.__slug) + "/" + encodeURIComponent("~" + ref.hash + "." + ref.neighbours.indexOf(nb));
+  }
+  function boldRecord(ref, nb, slug) {
+    var sp = Object.keys(nb.species).filter(Boolean);
+    return {
+      __bold: true, __slug: slug, __ids: nb.ids, __nb: nb,
+      "Vetenskapligt namn": sp.length ? sp.join(" / ") : "okänd art",
+      "Artnamn": "BOLD-sekvens", "COI": nb.seq
+    };
+  }
+  // Resolve one side of #/c/: an own individual, or "~hash.n" (loads the file) → cb(record|null)
+  function resolveCompare(slug, cb) {
+    slug = decodeURIComponent(slug || "");
+    var m = /^~([0-9a-f]+)\.(\d+)$/.exec(slug);
+    if (!m) return cb(resolve(slug));
+    loadRef({ src: "ref/" + m[1] + ".js", store: "DNA_REF", hash: m[1] }, function (ref) {
+      var nb = ref && ref.neighbours[+m[2]];
+      cb(nb && nb.seq ? boldRecord(ref, nb, slug) : null);
+    });
+  }
   function goCompare(a, b) { setHash("/c/" + encodeURIComponent(a.__slug) + "/" + encodeURIComponent(b.__slug)); }
 
   function setHash(h) {
@@ -3411,7 +3446,7 @@
     return slugMap[slug] || snFirst[slug] || null;
   }
 
-  var wasBinTab = false;
+  var wasBinTab = false, compareToken = 0;
   function route() {
     var hash = location.hash.replace(/^#/, ""), qi = hash.indexOf("?");
     var query = qi === -1 ? "" : hash.slice(qi + 1);
@@ -3425,6 +3460,7 @@
       ? "Välj en eller flera BIN:ar (högst " + BIN_MAX + ") och tryck Visa valda, eller klicka på en rad. Sidan visar bara de BIN:arnas sekvenser, varje BIN i egen färg, och dina egna fynd som svarta romber."
       : "Söker i artnamn, vetenskapligt namn, lokalnamn, provins och samlingsnummer. Alla ord måste matcha.";
     binFilter = null;
+    compareToken++; // a pending comparison lookup is dropped when navigating elsewhere
     if (parts[0] === "s" && parts[1]) {
       var sp = speciesMap[decodeURIComponent(parts[1])];
       var others = [];
@@ -3471,8 +3507,14 @@
       var r = resolve(parts[1]);
       if (r) { renderDetail(r); return; }
     } else if (parts[0] === "c" && parts[1] && parts[2]) {
-      var a = resolve(parts[1]), b = resolve(parts[2]);
-      if (a && b) { renderCompare(a, b); return; }
+      var cTok = ++compareToken;
+      resolveCompare(parts[1], function (a) {
+        resolveCompare(parts[2], function (b) {
+          if (cTok !== compareToken) return;
+          if (a && b) renderCompare(a, b); else renderList();
+        });
+      });
+      return;
     }
     renderList();
   }
