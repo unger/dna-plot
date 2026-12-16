@@ -13,6 +13,7 @@ Also gives the BIN of the nearest sequence that has one.
 """
 import json
 import re
+import sqlite3
 
 from build_reference import load_own, make_slug, write_js
 
@@ -37,6 +38,22 @@ def fold(name):
 
 def diff(nb):
     return round(100 - nb["identity"], 2)
+
+
+def bold_ids(own, slug):
+    """{slug: BOLD process id} for individuals already in BOLD.
+
+    The link is BOLD's fieldid, which holds our Samlings-nummer (the Artportalen link in
+    specimen_linkout matches too; checked: both give the same 106 individuals).
+    """
+    by_field = {}
+    db = sqlite3.connect("data/bold/bold.sqlite")
+    for pid, raw in db.execute("SELECT record_id, json FROM raw"):
+        fid = json.loads(raw).get("fieldid")
+        if fid:
+            by_field.setdefault(fid, set()).add(pid.split(".")[0])
+    return {slug(r): sorted(by_field[r["Samlings-nummer"]])[0]
+            for r in own if r.get("Samlings-nummer") in by_field}
 
 
 def main():
@@ -83,6 +100,9 @@ def main():
             entry["bin_d"] = diff(with_bin)
         summary[sl] = entry
     write_js("ref/summary.js", "window.DNA_REF_SUMMARY=", summary)
+    ids = bold_ids(load_own(), slug)
+    write_js("ref/bold_ids.js", "window.DNA_BOLD_IDS=", ids)
+    print(len(ids), "individuals found in BOLD by Samlings-nummer = fieldid")
     counts = {}
     for e in summary.values():
         counts[e["st"]] = counts.get(e["st"], 0) + 1

@@ -342,6 +342,7 @@
 <script src="data.js"></script>
 <script src="ref/index.js"></script>
 <script src="ref/summary.js"></script>
+<script src="ref/bold_ids.js"></script>
 <script src="ref/species.js"></script>
 <script src="ref/suspicious.js"></script>
 <script src="ref/bins.js"></script>
@@ -654,6 +655,11 @@
     var link = rec["Länk"]
       ? '<dt>Länk</dt><dd><a href="' + esc(rec["Länk"]) + '" target="_blank" rel="noopener">Artportalen ↗</a></dd>'
       : "";
+    var boldId = (window.DNA_BOLD_IDS || {})[rec.__slug];
+    if (boldId) {
+      link += '<dt>BOLD</dt><dd><a href="https://portal.boldsystems.org/record/' + encodeURIComponent(boldId) +
+        '" target="_blank" rel="noopener">' + esc(boldId) + " ↗</a></dd>";
+    }
     return '<dl class="fields">' + rows + link + "</dl>";
   }
 
@@ -922,6 +928,11 @@
     var link = r["Länk"]
       ? '<dd class="link-row"><a href="' + esc(r["Länk"]) + '" target="_blank" rel="noopener">' + esc(r["Länk"]) + "</a></dd>"
       : "";
+    var boldId = (window.DNA_BOLD_IDS || {})[r.__slug];
+    if (boldId) {
+      link += '<dd class="link-row"><a href="https://portal.boldsystems.org/record/' + encodeURIComponent(boldId) +
+        '" target="_blank" rel="noopener">BOLD: ' + esc(boldId) + " ↗</a></dd>";
+    }
 
     var similar = similarTo(r);
 
