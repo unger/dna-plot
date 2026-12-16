@@ -60,7 +60,7 @@ BOLD data only. After editing `bin_species.txt`, refresh them with
 ## Data source
 
 Reference sequences, species names and BIN assignments come from BOLD Systems
-(https://boldsystems.org), retrieved 2026-10-06 (genus *Coleophora*, marker COI-5P).
+(https://boldsystems.org), retrieved 2026-12-16 (genus *Coleophora*, marker COI-5P).
 Please cite, as BOLD asks (https://boldsystems.org/about/citation/):
 
 - Ratnasingham S, Hebert PDN (2013). A DNA-Based Registry for All Animal Species: The Barcode Index

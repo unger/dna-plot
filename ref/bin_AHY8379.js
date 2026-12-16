@@ -1,0 +1,1 @@
+window.DNA_REF_BIN=window.DNA_REF_BIN||{};window.DNA_REF_BIN["BOLD:AHY8379"]={"bin":"BOLD:AHY8379","own":[],"seqs":[],"sus":[{"country":"Italy","id":"BCLEP4580-23.COI-5P","reason":"3,4 % från egna namnet, 1 % från bucovinella.","species":"Coleophora dianthi"}]};
