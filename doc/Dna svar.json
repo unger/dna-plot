@@ -20,6 +20,7 @@
     "Underfamilj": null,
     "Släkte": "Aproaerema",
     "Art": "cinctelloides",
+    "Alternativ art": "cinctelloides",
     "Data1": "COI",
     "Data2": "NEW"
   },
@@ -44,6 +45,7 @@
     "Underfamilj": "Agathidinae",
     "Släkte": "Bassus",
     "Art": "cingulipes",
+    "Alternativ art": "cingulipes",
     "Data1": "COI",
     "Data2": null
   },
@@ -68,6 +70,7 @@
     "Underfamilj": "Braconinae",
     "Släkte": "Bracon",
     "Art": "GMPSE11699-24",
+    "Alternativ art": "GMPSE11699-24",
     "Data1": "COI",
     "Data2": null
   },
@@ -92,6 +95,7 @@
     "Underfamilj": "Braconinae",
     "Släkte": "Bracon",
     "Art": "CGBTA540-08",
+    "Alternativ art": "CGBTA540-08",
     "Data1": "COI",
     "Data2": null
   },
@@ -116,6 +120,7 @@
     "Underfamilj": "Campopleginae",
     "Släkte": "NA",
     "Art": "sp.SL1167",
+    "Alternativ art": "sp.SL1167",
     "Data1": "COI",
     "Data2": null
   },
@@ -140,6 +145,7 @@
     "Underfamilj": "Campopleginae",
     "Släkte": "NA",
     "Art": "sp.SL1167",
+    "Alternativ art": "sp.SL1167",
     "Data1": "COI",
     "Data2": null
   },
@@ -164,6 +170,7 @@
     "Underfamilj": "Cheloninae",
     "Släkte": "Chelonus",
     "Art": "sp.SL284",
+    "Alternativ art": "sp.SL284",
     "Data1": "COI",
     "Data2": null
   },
@@ -188,6 +195,7 @@
     "Underfamilj": "Cheloninae",
     "Släkte": "Chelonus",
     "Art": "sp.SL284",
+    "Alternativ art": "sp.SL284",
     "Data1": "COI",
     "Data2": "Parasitized"
   },
@@ -212,6 +220,7 @@
     "Underfamilj": "Eulophidae",
     "Släkte": "Chrysocharis",
     "Art": "sp.SL1168",
+    "Alternativ art": "sp.SL1168",
     "Data1": "COI",
     "Data2": null
   },
@@ -236,6 +245,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "absinthii",
+    "Alternativ art": "absinthii",
     "Data1": "COI",
     "Data2": null
   },
@@ -260,6 +270,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "absinthii",
+    "Alternativ art": "absinthii",
     "Data1": "COI",
     "Data2": null
   },
@@ -284,6 +295,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "adelogrammella",
+    "Alternativ art": "adelogrammella",
     "Data1": "COI",
     "Data2": null
   },
@@ -308,6 +320,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "adjectella",
+    "Alternativ art": "adjectella",
     "Data1": "COI",
     "Data2": null
   },
@@ -332,6 +345,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "adjectella",
+    "Alternativ art": "adjectella",
     "Data1": "COI",
     "Data2": null
   },
@@ -356,6 +370,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "adspersella",
+    "Alternativ art": "adspersella",
     "Data1": "COI",
     "Data2": null
   },
@@ -380,6 +395,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "adspersella",
+    "Alternativ art": "adspersella",
     "Data1": "COI",
     "Data2": null
   },
@@ -404,6 +420,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ahenella",
+    "Alternativ art": "ahenella",
     "Data1": "COI",
     "Data2": null
   },
@@ -428,6 +445,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ahenella",
+    "Alternativ art": "ahenella",
     "Data1": "COI",
     "Data2": null
   },
@@ -452,6 +470,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "albidella",
+    "Alternativ art": "albidella",
     "Data1": "COI",
     "Data2": null
   },
@@ -476,6 +495,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "alcyonipennella",
+    "Alternativ art": "alcyonipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -500,6 +520,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "alcyonipennella",
+    "Alternativ art": "alcyonipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -524,6 +545,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "GBMIN27246-13",
+    "Alternativ art": "GBMIN27246-13",
     "Data1": "COI",
     "Data2": null
   },
@@ -548,6 +570,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "GBMIN27246-13",
+    "Alternativ art": "GBMIN27246-13",
     "Data1": "COI",
     "Data2": null
   },
@@ -572,6 +595,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "alticolella",
+    "Alternativ art": "alticolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -596,6 +620,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "alticolella",
+    "Alternativ art": "alticolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -620,6 +645,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "amellivora",
+    "Alternativ art": "amellivora",
     "Data1": "COI",
     "Data2": null
   },
@@ -644,6 +670,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "amellivora",
+    "Alternativ art": "amellivora",
     "Data1": "COI",
     "Data2": null
   },
@@ -668,6 +695,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "arctostaphyli",
+    "Alternativ art": "arctostaphyli",
     "Data1": "COI",
     "Data2": null
   },
@@ -692,6 +720,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "arctostaphyli",
+    "Alternativ art": "arctostaphyli",
     "Data1": "COI",
     "Data2": null
   },
@@ -716,6 +745,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "argentula",
+    "Alternativ art": "argentula",
     "Data1": "COI",
     "Data2": null
   },
@@ -740,6 +770,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LECOL157-10",
+    "Alternativ art": "LECOL157-10(asteris)",
     "Data1": "COI",
     "Data2": null
   },
@@ -764,6 +795,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LECOL157-10(asteris)",
+    "Alternativ art": "LECOL157-10(asteris)",
     "Data1": "COI",
     "Data2": null
   },
@@ -788,6 +820,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LECOL157-10(asteris)",
+    "Alternativ art": "LECOL157-10(asteris)",
     "Data1": "COI",
     "Data2": null
   },
@@ -812,6 +845,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LECOL157-10(asteris)",
+    "Alternativ art": "LECOL157-10(asteris)",
     "Data1": "COI",
     "Data2": null
   },
@@ -836,6 +870,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LECOL157-10(asteris)",
+    "Alternativ art": "LECOL157-10(asteris)",
     "Data1": "COI",
     "Data2": null
   },
@@ -860,6 +895,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LECOL157-10(asteris)",
+    "Alternativ art": "LECOL157-10(asteris)",
     "Data1": "COI",
     "Data2": null
   },
@@ -884,6 +920,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "AKLEP134-22(atriplicis/cervinella)",
+    "Alternativ art": "AKLEP134-22(atriplicis/cervinella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -908,6 +945,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "avellanae",
+    "Alternativ art": "avellanae",
     "Data1": "COI",
     "Data2": null
   },
@@ -932,6 +970,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "avellanae",
+    "Alternativ art": "avellanae",
     "Data1": "COI",
     "Data2": null
   },
@@ -956,6 +995,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "avellanae",
+    "Alternativ art": "avellanae",
     "Data1": "COI",
     "Data2": null
   },
@@ -980,6 +1020,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "avellanae",
+    "Alternativ art": "avellanae",
     "Data1": "COI",
     "Data2": null
   },
@@ -1004,6 +1045,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ballotella",
+    "Alternativ art": "ballotella",
     "Data1": "COI",
     "Data2": null
   },
@@ -1028,6 +1070,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ballotella",
+    "Alternativ art": "ballotella",
     "Data1": "COI",
     "Data2": null
   },
@@ -1052,6 +1095,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ballotella",
+    "Alternativ art": "ballotella",
     "Data1": "COI",
     "Data2": null
   },
@@ -1076,6 +1120,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ballotella",
+    "Alternativ art": "ballotella",
     "Data1": "COI",
     "Data2": null
   },
@@ -1100,6 +1145,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "betulella",
+    "Alternativ art": "betulella",
     "Data1": "COI",
     "Data2": null
   },
@@ -1124,6 +1170,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "betulella",
+    "Alternativ art": "betulella",
     "Data1": "COI",
     "Data2": null
   },
@@ -1148,6 +1195,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "binderella",
+    "Alternativ art": "binderella",
     "Data1": "COI",
     "Data2": null
   },
@@ -1172,6 +1220,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "caelebipennella",
+    "Alternativ art": "caelebipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -1196,6 +1245,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "caelebipennella",
+    "Alternativ art": "caelebipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -1220,6 +1270,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "clypeiferella",
+    "Alternativ art": "clypeiferella",
     "Data1": "COI",
     "Data2": null
   },
@@ -1244,6 +1295,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "clypeiferella",
+    "Alternativ art": "clypeiferella",
     "Data1": "COI",
     "Data2": null
   },
@@ -1268,6 +1320,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "colutella",
+    "Alternativ art": "colutella",
     "Data1": "COI",
     "Data2": null
   },
@@ -1292,6 +1345,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "coronillae",
+    "Alternativ art": "coronillae",
     "Data1": "COI",
     "Data2": null
   },
@@ -1316,6 +1370,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "currucipennella",
+    "Alternativ art": "currucipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -1340,6 +1395,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "currucipennella",
+    "Alternativ art": "currucipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -1364,6 +1420,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ABOLA934-15",
+    "Alternativ art": "ABOLA934-15(directella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -1388,6 +1445,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ABOLA934-15(directella)",
+    "Alternativ art": "ABOLA934-15(directella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -1412,6 +1470,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ABOLA934-15(directella)",
+    "Alternativ art": "ABOLA934-15(directella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -1436,6 +1495,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ABOLA934-15(directella)",
+    "Alternativ art": "ABOLA934-15(directella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -1460,6 +1520,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ABOLA934-15(directella)",
+    "Alternativ art": "ABOLA934-15(directella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -1484,6 +1545,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEPRU036-24(directella)",
+    "Alternativ art": "LEPRU036-24(directella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -1508,6 +1570,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "discordella",
+    "Alternativ art": "discordella",
     "Data1": "COI",
     "Data2": null
   },
@@ -1532,6 +1595,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ABOLA934-15(directella)",
+    "Alternativ art": "ABOLA934-15(directella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -1556,6 +1620,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "flavipennella",
+    "Alternativ art": "flavipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -1580,6 +1645,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "flavipennella",
+    "Alternativ art": "flavipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -1604,6 +1670,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "flavipennella",
+    "Alternativ art": "flavipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -1628,6 +1695,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "flavipennella",
+    "Alternativ art": "flavipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -1652,6 +1720,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "follicularis",
+    "Alternativ art": "follicularis",
     "Data1": "COI",
     "Data2": null
   },
@@ -1676,6 +1745,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "follicularis",
+    "Alternativ art": "follicularis",
     "Data1": "COI",
     "Data2": null
   },
@@ -1700,6 +1770,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "follicularis",
+    "Alternativ art": "follicularis",
     "Data1": "COI",
     "Data2": null
   },
@@ -1724,6 +1795,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "galbulipenella",
+    "Alternativ art": "galbulipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -1748,6 +1820,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "galbulipenella",
+    "Alternativ art": "galbulipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -1772,6 +1845,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "galbulipenella",
+    "Alternativ art": "galbulipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -1796,6 +1870,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "galbulipenella",
+    "Alternativ art": "galbulipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -1820,6 +1895,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "galbulipenella",
+    "Alternativ art": "galbulipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -1844,6 +1920,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "galbulipenella",
+    "Alternativ art": "galbulipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -1868,6 +1945,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "glaucicolella",
+    "Alternativ art": "glaucicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -1892,6 +1970,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "glaucicolella",
+    "Alternativ art": "glaucicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -1916,6 +1995,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "glaucicolella",
+    "Alternativ art": "glaucicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -1940,6 +2020,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "glaucicolella",
+    "Alternativ art": "glaucicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -1964,6 +2045,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "glitzella",
+    "Alternativ art": "glitzella",
     "Data1": "COI",
     "Data2": null
   },
@@ -1988,6 +2070,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "glitzella",
+    "Alternativ art": "glitzella",
     "Data1": "COI",
     "Data2": null
   },
@@ -2012,6 +2095,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "glitzella",
+    "Alternativ art": "glitzella",
     "Data1": "COI",
     "Data2": null
   },
@@ -2036,6 +2120,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "glitzella",
+    "Alternativ art": "glitzella",
     "Data1": "COI",
     "Data2": null
   },
@@ -2060,6 +2145,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "glitzella",
+    "Alternativ art": "glitzella",
     "Data1": "COI",
     "Data2": null
   },
@@ -2084,6 +2170,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "glitzella",
+    "Alternativ art": "glitzella",
     "Data1": "COI",
     "Data2": null
   },
@@ -2108,6 +2195,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "glitzella",
+    "Alternativ art": "glitzella",
     "Data1": "COI",
     "Data2": null
   },
@@ -2132,6 +2220,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "glitzella",
+    "Alternativ art": "glitzella",
     "Data1": "COI",
     "Data2": null
   },
@@ -2156,6 +2245,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "gnaphalii",
+    "Alternativ art": "gnaphalii",
     "Data1": "COI",
     "Data2": null
   },
@@ -2180,6 +2270,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "gnaphalii",
+    "Alternativ art": "gnaphalii",
     "Data1": "COI",
     "Data2": null
   },
@@ -2204,6 +2295,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFID513-10(graminicolella/nutantella/silenella)",
+    "Alternativ art": "LEFID513-10(graminicolella/nutantella/silenella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -2228,6 +2320,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFID513-10(graminicolella/nutantella/silenella)",
+    "Alternativ art": "LEFID513-10(graminicolella/nutantella/silenella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -2252,6 +2345,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ELACA250-10(hackmani)",
+    "Alternativ art": "ELACA250-10(hackmani)",
     "Data1": "COI",
     "Data2": null
   },
@@ -2276,6 +2370,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ELACA250-10(hackmani)",
+    "Alternativ art": "ELACA250-10(hackmani)",
     "Data1": "COI",
     "Data2": null
   },
@@ -2300,6 +2395,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ELACA250-10(hackmani)",
+    "Alternativ art": "ELACA250-10(hackmani)",
     "Data1": "COI",
     "Data2": null
   },
@@ -2324,6 +2420,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ELACA250-10(hackmani)",
+    "Alternativ art": "ELACA250-10(hackmani)",
     "Data1": "COI",
     "Data2": null
   },
@@ -2348,6 +2445,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ELACA250-10(hackmani)",
+    "Alternativ art": "ELACA250-10(hackmani)",
     "Data1": "COI",
     "Data2": null
   },
@@ -2372,6 +2470,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ELACA250-10(hackmani)",
+    "Alternativ art": "ELACA250-10(hackmani)",
     "Data1": "COI",
     "Data2": null
   },
@@ -2396,6 +2495,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ELACA250-10(hackmani)",
+    "Alternativ art": "ELACA250-10(hackmani)",
     "Data1": "COI",
     "Data2": null
   },
@@ -2420,6 +2520,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "sp.SL1166",
+    "Alternativ art": "sp.SL1166",
     "Data1": "COI",
     "Data2": null
   },
@@ -2444,6 +2545,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "sp.SL1166",
+    "Alternativ art": "sp.SL1166",
     "Data1": "COI",
     "Data2": null
   },
@@ -2468,6 +2570,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "sp.SL1166",
+    "Alternativ art": "sp.SL1166",
     "Data1": "COI",
     "Data2": null
   },
@@ -2492,6 +2595,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "sp.SL1166",
+    "Alternativ art": "sp.SL1166",
     "Data1": "COI",
     "Data2": null
   },
@@ -2516,6 +2620,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "sp.SL1166",
+    "Alternativ art": "sp.SL1166",
     "Data1": "COI",
     "Data2": null
   },
@@ -2540,6 +2645,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "sp.SL1166",
+    "Alternativ art": "sp.SL1166",
     "Data1": "COI",
     "Data2": null
   },
@@ -2564,6 +2670,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "sp.SL1166",
+    "Alternativ art": "sp.SL1166",
     "Data1": "COI",
     "Data2": null
   },
@@ -2588,6 +2695,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "sp.SL1166",
+    "Alternativ art": "sp.SL1166",
     "Data1": "COI",
     "Data2": null
   },
@@ -2612,6 +2720,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "sp.SL1176",
+    "Alternativ art": "sp.SL1176",
     "Data1": "COI",
     "Data2": null
   },
@@ -2636,6 +2745,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "sp.SL1177",
+    "Alternativ art": "sp.SL1177",
     "Data1": "COI",
     "Data2": null
   },
@@ -2660,6 +2770,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "hemerobiella",
+    "Alternativ art": "hemerobiella",
     "Data1": "COI",
     "Data2": null
   },
@@ -2684,6 +2795,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "hemerobiella",
+    "Alternativ art": "hemerobiella",
     "Data1": "COI",
     "Data2": null
   },
@@ -2708,6 +2820,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "hydrolapathella",
+    "Alternativ art": "hydrolapathella",
     "Data1": "COI",
     "Data2": null
   },
@@ -2732,6 +2845,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "hydrolapathella",
+    "Alternativ art": "hydrolapathella",
     "Data1": "COI",
     "Data2": null
   },
@@ -2756,6 +2870,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ibipennella",
+    "Alternativ art": "ibipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -2780,6 +2895,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ibipennella",
+    "Alternativ art": "ibipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -2804,6 +2920,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ibipennella",
+    "Alternativ art": "ibipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -2828,6 +2945,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ibipennella",
+    "Alternativ art": "ibipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -2852,6 +2970,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "juncicolella",
+    "Alternativ art": "juncicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -2876,6 +2995,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "laricella/sibiricella",
+    "Alternativ art": "laricella/sibiricella",
     "Data1": "COI",
     "Data2": null
   },
@@ -2900,6 +3020,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ledi",
+    "Alternativ art": "ledi",
     "Data1": "COI",
     "Data2": null
   },
@@ -2924,6 +3045,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "limosipennella",
+    "Alternativ art": "limosipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -2948,6 +3070,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "limosipennella",
+    "Alternativ art": "limosipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -2972,6 +3095,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "lineolea",
+    "Alternativ art": "lineolea",
     "Data1": "COI",
     "Data2": null
   },
@@ -2996,6 +3120,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "lineolea",
+    "Alternativ art": "lineolea",
     "Data1": "COI",
     "Data2": null
   },
@@ -3020,6 +3145,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "lineolea",
+    "Alternativ art": "lineolea",
     "Data1": "COI",
     "Data2": null
   },
@@ -3044,6 +3170,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "lithargyrinella",
+    "Alternativ art": "lithargyrinella",
     "Data1": "COI",
     "Data2": null
   },
@@ -3068,6 +3195,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "lusciniaepennella",
+    "Alternativ art": "lusciniaepennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -3092,6 +3220,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "lusciniaepennella",
+    "Alternativ art": "lusciniaepennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -3116,6 +3245,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "lusciniaepennella",
+    "Alternativ art": "lusciniaepennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -3140,6 +3270,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "lusciniaepennella",
+    "Alternativ art": "lusciniaepennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -3164,6 +3295,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LECOL265-12",
+    "Alternativ art": "LECOL265-12",
     "Data1": "COI",
     "Data2": null
   },
@@ -3188,6 +3320,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LECOL265-12",
+    "Alternativ art": "LECOL265-12",
     "Data1": "COI",
     "Data2": null
   },
@@ -3212,6 +3345,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "FGMLB406-13",
+    "Alternativ art": "FGMLB406-13",
     "Data1": "COI",
     "Data2": null
   },
@@ -3236,6 +3370,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "FGMLB406-13",
+    "Alternativ art": "FGMLB406-13",
     "Data1": "COI",
     "Data2": null
   },
@@ -3260,6 +3395,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFIE264-10(obscuripalpella/thulea)",
+    "Alternativ art": "LEFIE264-10(obscuripalpella/thulea)",
     "Data1": "COI",
     "Data2": null
   },
@@ -3284,6 +3420,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ochrea",
+    "Alternativ art": "ochrea",
     "Data1": "COI",
     "Data2": null
   },
@@ -3308,6 +3445,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ochrea",
+    "Alternativ art": "ochrea",
     "Data1": "COI",
     "Data2": null
   },
@@ -3332,6 +3470,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "orbitella",
+    "Alternativ art": "orbitella",
     "Data1": "COI",
     "Data2": null
   },
@@ -3356,6 +3495,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "otidipennella",
+    "Alternativ art": "otidipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -3380,6 +3520,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "otidipennella",
+    "Alternativ art": "otidipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -3404,6 +3545,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "otidipennella",
+    "Alternativ art": "otidipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -3428,6 +3570,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "paripennella",
+    "Alternativ art": "paripennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -3452,6 +3595,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "COEUA055-11",
+    "Alternativ art": "COEUA055-11",
     "Data1": "COI",
     "Data2": null
   },
@@ -3476,6 +3620,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "COEUA055-11",
+    "Alternativ art": "COEUA055-11",
     "Data1": "COI",
     "Data2": null
   },
@@ -3500,6 +3645,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "partitella",
+    "Alternativ art": "partitella",
     "Data1": "COI",
     "Data2": null
   },
@@ -3524,6 +3670,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "peri",
+    "Alternativ art": "peri",
     "Data1": "COI",
     "Data2": null
   },
@@ -3548,6 +3695,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "peri",
+    "Alternativ art": "peri",
     "Data1": "COI",
     "Data2": null
   },
@@ -3572,6 +3720,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "peribenanderi",
+    "Alternativ art": "peribenanderi",
     "Data1": "COI",
     "Data2": null
   },
@@ -3596,6 +3745,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "potentillae",
+    "Alternativ art": "potentillae",
     "Data1": "COI",
     "Data2": null
   },
@@ -3620,6 +3770,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "potentillae",
+    "Alternativ art": "potentillae",
     "Data1": "COI",
     "Data2": null
   },
@@ -3644,6 +3795,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "potentillae",
+    "Alternativ art": "potentillae",
     "Data1": "COI",
     "Data2": null
   },
@@ -3668,6 +3820,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFIK623-10(proterella)",
+    "Alternativ art": "LEFIK623-10(proterella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -3692,6 +3845,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFIK623-10(proterella)",
+    "Alternativ art": "LEFIK623-10(proterella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -3716,6 +3870,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFIK623-10(proterella)",
+    "Alternativ art": "LEFIK623-10(proterella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -3740,6 +3895,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFIK623-10(proterella)",
+    "Alternativ art": "LEFIK623-10(proterella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -3764,6 +3920,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFIK623-10(proterella)",
+    "Alternativ art": "LEFIK623-10(proterella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -3788,6 +3945,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFIK623-10(proterella)",
+    "Alternativ art": "LEFIK623-10(proterella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -3812,6 +3970,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFIK623-10(proterella)",
+    "Alternativ art": "LEFIK623-10(proterella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -3836,6 +3995,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFIK623-10(proterella)",
+    "Alternativ art": "LEFIK623-10(proterella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -3860,6 +4020,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFIK623-10(proterella)",
+    "Alternativ art": "LEFIK623-10(proterella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -3884,6 +4045,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFIK623-10(proterella)",
+    "Alternativ art": "LEFIK623-10(proterella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -3908,6 +4070,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFIK623-10(proterella)",
+    "Alternativ art": "LEFIK623-10(proterella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -3932,6 +4095,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFIK623-10(proterella)",
+    "Alternativ art": "LEFIK623-10(proterella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -3956,6 +4120,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "FGMLK797-17",
+    "Alternativ art": "FGMLK797-17",
     "Data1": "COI",
     "Data2": null
   },
@@ -3980,6 +4145,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "FGMLK797-17",
+    "Alternativ art": "FGMLK797-17",
     "Data1": "COI",
     "Data2": null
   },
@@ -4004,6 +4170,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "pulchripennella",
+    "Alternativ art": "pyrrhulipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -4028,6 +4195,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ramosella",
+    "Alternativ art": "ramosella",
     "Data1": "COI",
     "Data2": null
   },
@@ -4052,6 +4220,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ramosella",
+    "Alternativ art": "ramosella",
     "Data1": "COI",
     "Data2": null
   },
@@ -4076,6 +4245,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ramosella",
+    "Alternativ art": "ramosella",
     "Data1": "COI",
     "Data2": null
   },
@@ -4100,6 +4270,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "salicorniae",
+    "Alternativ art": "salicorniae",
     "Data1": "COI",
     "Data2": null
   },
@@ -4124,6 +4295,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "salicorniae",
+    "Alternativ art": "salicorniae",
     "Data1": "COI",
     "Data2": null
   },
@@ -4148,6 +4320,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "saponariella",
+    "Alternativ art": "saponariella",
     "Data1": "COI",
     "Data2": null
   },
@@ -4172,6 +4345,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "saxicolella",
+    "Alternativ art": "saxicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -4196,6 +4370,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "saxicolella",
+    "Alternativ art": "saxicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -4220,6 +4395,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "saxicolella",
+    "Alternativ art": "saxicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -4244,6 +4420,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "saxicolella",
+    "Alternativ art": "saxicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -4268,6 +4445,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "saxicolella",
+    "Alternativ art": "saxicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -4292,6 +4470,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "saxicolella",
+    "Alternativ art": "saxicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -4316,6 +4495,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "saxicolella",
+    "Alternativ art": "saxicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -4340,6 +4520,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "saxicolella",
+    "Alternativ art": "saxicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -4364,6 +4545,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "saxicolella",
+    "Alternativ art": "saxicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -4388,6 +4570,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "saxicolella",
+    "Alternativ art": "saxicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -4412,6 +4595,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "saxicolella",
+    "Alternativ art": "saxicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -4436,6 +4620,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "serratella",
+    "Alternativ art": "serratella",
     "Data1": "COI",
     "Data2": null
   },
@@ -4460,6 +4645,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "serratella",
+    "Alternativ art": "serratella",
     "Data1": "COI",
     "Data2": null
   },
@@ -4484,6 +4670,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "serratella",
+    "Alternativ art": "serratella",
     "Data1": "COI",
     "Data2": null
   },
@@ -4508,6 +4695,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "serratella",
+    "Alternativ art": "serratella",
     "Data1": "COI",
     "Data2": null
   },
@@ -4532,6 +4720,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "solitariella",
+    "Alternativ art": "solitariella",
     "Data1": "COI",
     "Data2": null
   },
@@ -4556,6 +4745,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "solitariella",
+    "Alternativ art": "solitariella",
     "Data1": "COI",
     "Data2": null
   },
@@ -4580,6 +4770,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "spinella",
+    "Alternativ art": "spinella",
     "Data1": "COI",
     "Data2": null
   },
@@ -4604,6 +4795,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "spinella",
+    "Alternativ art": "spinella",
     "Data1": "COI",
     "Data2": null
   },
@@ -4628,6 +4820,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "spinella",
+    "Alternativ art": "spinella",
     "Data1": "COI",
     "Data2": null
   },
@@ -4652,6 +4845,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "spinella",
+    "Alternativ art": "spinella",
     "Data1": "COI",
     "Data2": null
   },
@@ -4676,6 +4870,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "spinella",
+    "Alternativ art": "spinella",
     "Data1": "COI",
     "Data2": null
   },
@@ -4700,6 +4895,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "spinella",
+    "Alternativ art": "spinella",
     "Data1": "COI",
     "Data2": null
   },
@@ -4724,6 +4920,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "spiraeella",
+    "Alternativ art": "spiraeella",
     "Data1": "COI",
     "Data2": null
   },
@@ -4748,6 +4945,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "spiraeella",
+    "Alternativ art": "spiraeella",
     "Data1": "COI",
     "Data2": null
   },
@@ -4772,6 +4970,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "sternipennella",
+    "Alternativ art": "sternipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -4796,6 +4995,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "sternipennella",
+    "Alternativ art": "sternipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -4820,6 +5020,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "sternipennella",
+    "Alternativ art": "sternipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -4844,6 +5045,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "sternipennella",
+    "Alternativ art": "sternipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -4868,6 +5070,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "succursella",
+    "Alternativ art": "succursella",
     "Data1": "COI",
     "Data2": null
   },
@@ -4892,6 +5095,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "succursella",
+    "Alternativ art": "succursella",
     "Data1": "COI",
     "Data2": null
   },
@@ -4916,6 +5120,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "succursella",
+    "Alternativ art": "succursella",
     "Data1": "COI",
     "Data2": null
   },
@@ -4940,6 +5145,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "succursella",
+    "Alternativ art": "succursella",
     "Data1": "COI",
     "Data2": null
   },
@@ -4964,6 +5170,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "sylvaticella",
+    "Alternativ art": "sylvaticella",
     "Data1": "COI",
     "Data2": null
   },
@@ -4988,6 +5195,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "taeniipennella",
+    "Alternativ art": "taeniipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -5012,6 +5220,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "tamesis",
+    "Alternativ art": "tamesis",
     "Data1": "COI",
     "Data2": null
   },
@@ -5036,6 +5245,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "tamesis",
+    "Alternativ art": "tamesis",
     "Data1": "COI",
     "Data2": null
   },
@@ -5060,6 +5270,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "trifolii",
+    "Alternativ art": "trifolii",
     "Data1": "COI",
     "Data2": null
   },
@@ -5084,6 +5295,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "trochilella",
+    "Alternativ art": "trochilella",
     "Data1": "COI",
     "Data2": null
   },
@@ -5108,6 +5320,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "FGMLI268-17",
+    "Alternativ art": "FGMLI268-17",
     "Data1": "COI",
     "Data2": null
   },
@@ -5132,6 +5345,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "FGMLI268-17",
+    "Alternativ art": "FGMLI268-17",
     "Data1": "COI",
     "Data2": null
   },
@@ -5156,6 +5370,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vacciniella",
+    "Alternativ art": "vacciniella",
     "Data1": "COI",
     "Data2": null
   },
@@ -5180,6 +5395,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vacciniella",
+    "Alternativ art": "vacciniella",
     "Data1": "COI",
     "Data2": null
   },
@@ -5204,6 +5420,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vacciniella",
+    "Alternativ art": "vacciniella",
     "Data1": "COI",
     "Data2": null
   },
@@ -5228,6 +5445,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vacciniella",
+    "Alternativ art": "vacciniella",
     "Data1": "COI",
     "Data2": null
   },
@@ -5252,6 +5470,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vacciniella",
+    "Alternativ art": "vacciniella",
     "Data1": "COI",
     "Data2": null
   },
@@ -5276,6 +5495,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vacciniella",
+    "Alternativ art": "vacciniella",
     "Data1": "COI",
     "Data2": null
   },
@@ -5300,6 +5520,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vacciniella",
+    "Alternativ art": "vacciniella",
     "Data1": "COI",
     "Data2": null
   },
@@ -5324,6 +5545,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vacciniella",
+    "Alternativ art": "vacciniella",
     "Data1": "COI",
     "Data2": null
   },
@@ -5348,6 +5570,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vacciniella",
+    "Alternativ art": "vacciniella",
     "Data1": "COI",
     "Data2": null
   },
@@ -5372,6 +5595,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vacciniella",
+    "Alternativ art": "vacciniella",
     "Data1": "COI",
     "Data2": null
   },
@@ -5396,6 +5620,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vacciniella",
+    "Alternativ art": "vacciniella",
     "Data1": "COI",
     "Data2": null
   },
@@ -5420,6 +5645,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vacciniella",
+    "Alternativ art": "vacciniella",
     "Data1": "COI",
     "Data2": null
   },
@@ -5444,6 +5670,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vacciniella",
+    "Alternativ art": "vacciniella",
     "Data1": "COI",
     "Data2": null
   },
@@ -5468,6 +5695,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vacciniella",
+    "Alternativ art": "vacciniella",
     "Data1": "COI",
     "Data2": null
   },
@@ -5492,6 +5720,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vacciniella",
+    "Alternativ art": "vacciniella",
     "Data1": "COI",
     "Data2": null
   },
@@ -5516,6 +5745,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vacciniella",
+    "Alternativ art": "vacciniella",
     "Data1": "COI",
     "Data2": null
   },
@@ -5540,6 +5770,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vacciniella",
+    "Alternativ art": "vacciniella",
     "Data1": "COI",
     "Data2": null
   },
@@ -5564,6 +5795,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "versurella",
+    "Alternativ art": "versurella",
     "Data1": "COI",
     "Data2": null
   },
@@ -5588,6 +5820,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "versurella",
+    "Alternativ art": "versurella",
     "Data1": "COI",
     "Data2": null
   },
@@ -5612,6 +5845,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vestianella",
+    "Alternativ art": "vestianella",
     "Data1": "COI",
     "Data2": null
   },
@@ -5636,6 +5870,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vestianella",
+    "Alternativ art": "vestianella",
     "Data1": "COI",
     "Data2": null
   },
@@ -5660,6 +5895,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vestianella",
+    "Alternativ art": "vestianella",
     "Data1": "COI",
     "Data2": null
   },
@@ -5684,6 +5920,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vestianella",
+    "Alternativ art": "vestianella",
     "Data1": "COI",
     "Data2": null
   },
@@ -5708,6 +5945,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vestianella",
+    "Alternativ art": "vestianella",
     "Data1": "COI",
     "Data2": null
   },
@@ -5732,6 +5970,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "violacea",
+    "Alternativ art": "violacea",
     "Data1": "COI",
     "Data2": null
   },
@@ -5756,6 +5995,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "violacea",
+    "Alternativ art": "violacea",
     "Data1": "COI",
     "Data2": null
   },
@@ -5780,6 +6020,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "violacea",
+    "Alternativ art": "violacea",
     "Data1": "COI",
     "Data2": null
   },
@@ -5804,6 +6045,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFIE886-10",
+    "Alternativ art": "LEFIE886-10(virgaureae)",
     "Data1": "COI",
     "Data2": null
   },
@@ -5828,6 +6070,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFIE886-10(virgaureae)",
+    "Alternativ art": "LEFIE886-10(virgaureae)",
     "Data1": "COI",
     "Data2": null
   },
@@ -5852,6 +6095,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFIE886-10(virgaureae)",
+    "Alternativ art": "LEFIE886-10(virgaureae)",
     "Data1": "COI",
     "Data2": null
   },
@@ -5876,6 +6120,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFIE886-10(virgaureae)",
+    "Alternativ art": "LEFIE886-10(virgaureae)",
     "Data1": "COI",
     "Data2": null
   },
@@ -5900,6 +6145,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFIE886-10(virgaureae)",
+    "Alternativ art": "LEFIE886-10(virgaureae)",
     "Data1": "COI",
     "Data2": null
   },
@@ -5924,6 +6170,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFIE886-10(virgaureae)",
+    "Alternativ art": "LEFIE886-10(virgaureae)",
     "Data1": "COI",
     "Data2": null
   },
@@ -5948,6 +6195,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFIE886-10(virgaureae)",
+    "Alternativ art": "LEFIE886-10(virgaureae)",
     "Data1": "COI",
     "Data2": null
   },
@@ -5972,6 +6220,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFIE886-10(virgaureae)",
+    "Alternativ art": "LEFIE886-10(virgaureae)",
     "Data1": "COI",
     "Data2": null
   },
@@ -5996,6 +6245,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFIE886-10(virgaureae)",
+    "Alternativ art": "LEFIE886-10(virgaureae)",
     "Data1": "COI",
     "Data2": null
   },
@@ -6020,6 +6270,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vitisella",
+    "Alternativ art": "vitisella",
     "Data1": "COI",
     "Data2": null
   },
@@ -6044,6 +6295,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vulnerariae",
+    "Alternativ art": "vulnerariae",
     "Data1": "COI",
     "Data2": null
   },
@@ -6068,6 +6320,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vulnerariae",
+    "Alternativ art": "vulnerariae",
     "Data1": "COI",
     "Data2": null
   },
@@ -6092,6 +6345,7 @@
     "Underfamilj": "Encyrtidae",
     "Släkte": "Copidosoma",
     "Art": "GMPQE1103-19",
+    "Alternativ art": "GMPQE1103-19",
     "Data1": "COI",
     "Data2": null
   },
@@ -6116,6 +6370,7 @@
     "Underfamilj": "Phygadeuontinae",
     "Släkte": "Bathythrix",
     "Art": "GMBSO057-18",
+    "Alternativ art": "GMBSO057-18",
     "Data1": "COI",
     "Data2": null
   },
@@ -6140,6 +6395,7 @@
     "Underfamilj": "Campopleginae",
     "Släkte": "Diadegma",
     "Art": "hygrobium",
+    "Alternativ art": "hygrobium",
     "Data1": "COI",
     "Data2": null
   },
@@ -6164,6 +6420,7 @@
     "Underfamilj": "Microgastrinae",
     "Släkte": "Dolichogenidea",
     "Art": "sicaria",
+    "Alternativ art": "sicaria",
     "Data1": "COI",
     "Data2": null
   },
@@ -6188,6 +6445,7 @@
     "Underfamilj": "Tryphoninae",
     "Släkte": "Eridolius",
     "Art": "ICHFI2153-16",
+    "Alternativ art": "ICHFI2153-16",
     "Data1": "COI",
     "Data2": null
   },
@@ -6212,6 +6470,7 @@
     "Underfamilj": null,
     "Släkte": "Eucosma",
     "Art": "CGUKD735-09",
+    "Alternativ art": "CGUKD735-09",
     "Data1": "COI",
     "Data2": null
   },
@@ -6236,6 +6495,7 @@
     "Underfamilj": "Phygadeuontinae",
     "Släkte": "Gelis",
     "Art": "agilis",
+    "Alternativ art": "agilis",
     "Data1": "COI",
     "Data2": null
   },
@@ -6260,6 +6520,7 @@
     "Underfamilj": "Phygadeuontinae",
     "Släkte": "Gelis",
     "Art": "agilis",
+    "Alternativ art": "agilis",
     "Data1": "COI",
     "Data2": null
   },
@@ -6284,6 +6545,7 @@
     "Underfamilj": "Phygadeuontinae",
     "Släkte": "Gelis",
     "Art": "areator",
+    "Alternativ art": "areator",
     "Data1": "COI",
     "Data2": null
   },
@@ -6308,6 +6570,7 @@
     "Underfamilj": "Phygadeuontinae",
     "Släkte": "Gelis",
     "Art": "areator",
+    "Alternativ art": "areator",
     "Data1": "COI",
     "Data2": null
   },
@@ -6332,6 +6595,7 @@
     "Underfamilj": null,
     "Släkte": "NA",
     "Art": "sp.SL1169",
+    "Alternativ art": "sp.SL1169",
     "Data1": "COI",
     "Data2": null
   },
@@ -6356,6 +6620,7 @@
     "Underfamilj": "Eulophidae",
     "Släkte": "Miotropis",
     "Art": "unipuncta",
+    "Alternativ art": "unipuncta",
     "Data1": "COI",
     "Data2": null
   },
@@ -6380,6 +6645,7 @@
     "Underfamilj": "Orgilinae",
     "Släkte": "Orgilus",
     "Art": "sp",
+    "Alternativ art": "sp",
     "Data1": "COI",
     "Data2": null
   },
@@ -6404,6 +6670,7 @@
     "Underfamilj": "Orgilinae",
     "Släkte": "Orgilus",
     "Art": "CNWBG2199-13",
+    "Alternativ art": "CNWBG2199-13",
     "Data1": "COI",
     "Data2": null
   },
@@ -6428,6 +6695,7 @@
     "Underfamilj": null,
     "Släkte": "Phycitodes",
     "Art": "albatella",
+    "Alternativ art": "albatella",
     "Data1": "COI",
     "Data2": null
   },
@@ -6452,6 +6720,7 @@
     "Underfamilj": null,
     "Släkte": "Phyllonorycter",
     "Art": "platani",
+    "Alternativ art": "platani",
     "Data1": "COI",
     "Data2": null
   },
@@ -6476,6 +6745,7 @@
     "Underfamilj": null,
     "Släkte": "Phyllonorycter",
     "Art": "platani",
+    "Alternativ art": "platani",
     "Data1": "COI",
     "Data2": null
   },
@@ -6500,6 +6770,7 @@
     "Underfamilj": null,
     "Släkte": "Phytomyptera",
     "Art": "nigrina",
+    "Alternativ art": "nigrina",
     "Data1": "COI",
     "Data2": null
   },
@@ -6524,6 +6795,7 @@
     "Underfamilj": "Pteromalidae",
     "Släkte": "Pteromalus",
     "Art": "semotus",
+    "Alternativ art": "semotus",
     "Data1": "COI",
     "Data2": "Parasitized"
   },
@@ -6548,6 +6820,7 @@
     "Underfamilj": "Pteromalidae",
     "Släkte": "Pteromalus",
     "Art": "NOPRA267-15",
+    "Alternativ art": "NOPRA267-15",
     "Data1": "COI",
     "Data2": null
   },
@@ -6572,6 +6845,7 @@
     "Underfamilj": "Pimplinae",
     "Släkte": "Scambus",
     "Art": "LMPAR185-16",
+    "Alternativ art": "LMPAR185-16",
     "Data1": "COI",
     "Data2": null
   },
@@ -6596,6 +6870,7 @@
     "Underfamilj": "Pimplinae",
     "Släkte": "Scambus",
     "Art": "buolianae",
+    "Alternativ art": "buolianae",
     "Data1": "COI",
     "Data2": null
   },
@@ -6620,6 +6895,7 @@
     "Underfamilj": "Ctenopelmatinae",
     "Släkte": "Campodorus",
     "Art": "CNKLF2196-15",
+    "Alternativ art": "CNKLF2196-15",
     "Data1": "COI",
     "Data2": null
   },
@@ -6644,6 +6920,7 @@
     "Underfamilj": null,
     "Släkte": "Platycheirus",
     "Art": "DTKNU775-24",
+    "Alternativ art": "DTKNU775-24",
     "Data1": "COI",
     "Data2": null
   },
@@ -6668,6 +6945,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ELACA250-10(hackmani)",
+    "Alternativ art": "ELACA250-10(hackmani)",
     "Data1": "COI",
     "Data2": null
   },
@@ -6692,6 +6970,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "alticolella",
+    "Alternativ art": "alticolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -6716,6 +6995,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ELACA250-10(hackmani)",
+    "Alternativ art": "ELACA250-10(hackmani)",
     "Data1": "COI",
     "Data2": null
   },
@@ -6740,6 +7020,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFIG731-10",
+    "Alternativ art": "LEFIG731-10",
     "Data1": "COI",
     "Data2": null
   },
@@ -6764,6 +7045,7 @@
     "Underfamilj": null,
     "Släkte": "Caloptilia",
     "Art": "cuculipennella",
+    "Alternativ art": "cuculipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -6788,6 +7070,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "sylvaticella",
+    "Alternativ art": "sylvaticella",
     "Data1": "COI",
     "Data2": null
   },
@@ -6812,6 +7095,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "saxicolella",
+    "Alternativ art": "saxicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -6836,6 +7120,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "glaucicolella",
+    "Alternativ art": "glaucicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -6860,6 +7145,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vestianella",
+    "Alternativ art": "vestianella",
     "Data1": "COI",
     "Data2": null
   },
@@ -6884,6 +7170,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "succursella",
+    "Alternativ art": "succursella",
     "Data1": "COI",
     "Data2": null
   },
@@ -6908,6 +7195,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "dianthi(LECOL327-12)",
+    "Alternativ art": "dianthi(LECOL327-12)",
     "Data1": "COI",
     "Data2": null
   },
@@ -6932,6 +7220,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "trochilella",
+    "Alternativ art": "trochilella",
     "Data1": "COI",
     "Data2": null
   },
@@ -6956,6 +7245,7 @@
     "Underfamilj": null,
     "Släkte": "Aethes",
     "Art": "kindermanniana",
+    "Alternativ art": "kindermanniana",
     "Data1": "COI",
     "Data2": null
   },
@@ -6980,6 +7270,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ABOLA934-15(directella)",
+    "Alternativ art": "ABOLA934-15(directella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -7004,6 +7295,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "discordella",
+    "Alternativ art": "discordella",
     "Data1": "COI",
     "Data2": null
   },
@@ -7028,6 +7320,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFIG731-10",
+    "Alternativ art": "LEFIG731-10",
     "Data1": "COI",
     "Data2": null
   },
@@ -7052,6 +7345,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "serratella",
+    "Alternativ art": "serratella",
     "Data1": "COI",
     "Data2": null
   },
@@ -7076,6 +7370,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "alcyonipennella",
+    "Alternativ art": "alcyonipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -7100,6 +7395,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "flavipennella",
+    "Alternativ art": "flavipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -7124,6 +7420,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "solitariella",
+    "Alternativ art": "solitariella",
     "Data1": "COI",
     "Data2": null
   },
@@ -7148,6 +7445,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LUME971-26",
+    "Alternativ art": "LUME971-26",
     "Data1": "COI",
     "Data2": null
   },
@@ -7172,6 +7470,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "alticolella",
+    "Alternativ art": "alticolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -7196,6 +7495,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "BSNHM2355-25",
+    "Alternativ art": "BSNHM2355-25",
     "Data1": "COI",
     "Data2": null
   },
@@ -7220,6 +7520,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vibicigerella",
+    "Alternativ art": "vibicigerella",
     "Data1": "COI",
     "Data2": null
   },
@@ -7244,6 +7545,7 @@
     "Underfamilj": null,
     "Släkte": "Thiotricha",
     "Art": "subocellea",
+    "Alternativ art": "subocellea",
     "Data1": "COI",
     "Data2": null
   },
@@ -7268,6 +7570,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "discordella",
+    "Alternativ art": "discordella",
     "Data1": "COI",
     "Data2": null
   },
@@ -7292,6 +7595,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "discordella",
+    "Alternativ art": "discordella",
     "Data1": "COI",
     "Data2": null
   },
@@ -7316,6 +7620,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "tamesis",
+    "Alternativ art": "tamesis",
     "Data1": "COI",
     "Data2": null
   },
@@ -7340,6 +7645,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "adspersella",
+    "Alternativ art": "adspersella",
     "Data1": "COI",
     "Data2": null
   },
@@ -7364,6 +7670,7 @@
     "Underfamilj": null,
     "Släkte": "Thiotricha",
     "Art": "subocellea",
+    "Alternativ art": "subocellea",
     "Data1": "COI",
     "Data2": null
   },
@@ -7388,6 +7695,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "flavipennella",
+    "Alternativ art": "flavipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -7412,6 +7720,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "trochilella",
+    "Alternativ art": "trochilella",
     "Data1": "COI",
     "Data2": null
   },
@@ -7436,6 +7745,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFID513-10(graminicolella/nutantella/silenella)",
+    "Alternativ art": "LEFID513-10(graminicolella/nutantella/silenella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -7460,6 +7770,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LUME971-26",
+    "Alternativ art": "LUME971-26",
     "Data1": "COI",
     "Data2": null
   },
@@ -7484,6 +7795,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "saxicolella",
+    "Alternativ art": "saxicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -7508,6 +7820,7 @@
     "Underfamilj": null,
     "Släkte": "Phycitodes",
     "Art": "albatella",
+    "Alternativ art": "albatella",
     "Data1": "COI",
     "Data2": null
   },
@@ -7532,6 +7845,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "glitzella",
+    "Alternativ art": "glitzella",
     "Data1": "COI",
     "Data2": null
   },
@@ -7556,6 +7870,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ELACA250-10(hackmani)",
+    "Alternativ art": "ELACA250-10(hackmani)",
     "Data1": "COI",
     "Data2": null
   },
@@ -7580,6 +7895,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "sp.SL1176",
+    "Alternativ art": "sp.SL1176",
     "Data1": "COI",
     "Data2": null
   },
@@ -7604,6 +7920,7 @@
     "Underfamilj": null,
     "Släkte": "Aproaerema",
     "Art": "cinctella",
+    "Alternativ art": "cinctella",
     "Data1": "COI",
     "Data2": null
   },
@@ -7628,6 +7945,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "alcyonipennella",
+    "Alternativ art": "alcyonipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -7652,6 +7970,7 @@
     "Underfamilj": null,
     "Släkte": "Epinotia",
     "Art": "nemorivaga",
+    "Alternativ art": "nemorivaga",
     "Data1": "COI",
     "Data2": null
   },
@@ -7676,6 +7995,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "flavipennella",
+    "Alternativ art": "flavipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -7700,6 +8020,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "betulella",
+    "Alternativ art": "betulella",
     "Data1": "COI",
     "Data2": null
   },
@@ -7724,6 +8045,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "conyzae",
+    "Alternativ art": "conyzae",
     "Data1": "COI",
     "Data2": null
   },
@@ -7748,6 +8070,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vacciniella",
+    "Alternativ art": "vacciniella",
     "Data1": "COI",
     "Data2": null
   },
@@ -7772,6 +8095,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vestianella",
+    "Alternativ art": "vestianella",
     "Data1": "COI",
     "Data2": null
   },
@@ -7796,6 +8120,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "alticolella",
+    "Alternativ art": "alticolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -7820,6 +8145,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "glitzella",
+    "Alternativ art": "glitzella",
     "Data1": "COI",
     "Data2": null
   },
@@ -7844,6 +8170,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ELACA250-10(hackmani)",
+    "Alternativ art": "ELACA250-10(hackmani)",
     "Data1": "COI",
     "Data2": null
   },
@@ -7868,6 +8195,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "sp.SL1176",
+    "Alternativ art": "sp.SL1176",
     "Data1": "COI",
     "Data2": null
   },
@@ -7892,6 +8220,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "dianthi(LECOL327-12)",
+    "Alternativ art": "dianthi(LECOL327-12)",
     "Data1": "COI",
     "Data2": null
   },
@@ -7916,6 +8245,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "alcyonipennella",
+    "Alternativ art": "alcyonipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -7940,6 +8270,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "MNAS423-19",
+    "Alternativ art": "MNAS423-19",
     "Data1": "COI",
     "Data2": null
   },
@@ -7964,6 +8295,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "flavipennella",
+    "Alternativ art": "flavipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -7988,6 +8320,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LUME971-26",
+    "Alternativ art": "LUME971-26",
     "Data1": "COI",
     "Data2": null
   },
@@ -8012,6 +8345,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vestianella",
+    "Alternativ art": "vestianella",
     "Data1": "COI",
     "Data2": null
   },
@@ -8036,6 +8370,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "caespititiella",
+    "Alternativ art": "caespititiella",
     "Data1": "COI",
     "Data2": null
   },
@@ -8060,6 +8395,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "argentula",
+    "Alternativ art": "argentula",
     "Data1": "COI",
     "Data2": null
   },
@@ -8084,6 +8420,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "taeniipennella",
+    "Alternativ art": "taeniipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -8108,6 +8445,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ELACA250-10(hackmani)",
+    "Alternativ art": "ELACA250-10(hackmani)",
     "Data1": "COI",
     "Data2": null
   },
@@ -8132,6 +8470,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "MPEA447-08",
+    "Alternativ art": "MPEA447-08",
     "Data1": "COI",
     "Data2": null
   },
@@ -8156,6 +8495,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "trochilella",
+    "Alternativ art": "trochilella",
     "Data1": "COI",
     "Data2": null
   },
@@ -8180,6 +8520,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEPRU036-24(directella)",
+    "Alternativ art": "LEPRU036-24(directella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -8204,6 +8545,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "alcyonipennella",
+    "Alternativ art": "alcyonipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -8228,6 +8570,7 @@
     "Underfamilj": null,
     "Släkte": "Phycitodes",
     "Art": "albatella",
+    "Alternativ art": "albatella",
     "Data1": "COI",
     "Data2": null
   },
@@ -8252,6 +8595,7 @@
     "Underfamilj": null,
     "Släkte": "Homoeosoma",
     "Art": "ARISE2897-26",
+    "Alternativ art": "ARISE2897-26",
     "Data1": "COI",
     "Data2": null
   },
@@ -8276,6 +8620,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "arctostaphyli",
+    "Alternativ art": "arctostaphyli",
     "Data1": "COI",
     "Data2": null
   },
@@ -8300,6 +8645,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "alcyonipennella",
+    "Alternativ art": "alcyonipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -8324,6 +8670,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "alcyonipennella",
+    "Alternativ art": "alcyonipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -8348,6 +8695,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vestianella",
+    "Alternativ art": "vestianella",
     "Data1": "COI",
     "Data2": null
   },
@@ -8372,6 +8720,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "glaucicolella",
+    "Alternativ art": "glaucicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -8396,6 +8745,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ELACA250-10(hackmani)",
+    "Alternativ art": "ELACA250-10(hackmani)",
     "Data1": "COI",
     "Data2": null
   },
@@ -8420,6 +8770,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ABOLA934-15(directella)",
+    "Alternativ art": "ABOLA934-15(directella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -8444,6 +8795,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "argentula",
+    "Alternativ art": "argentula",
     "Data1": "COI",
     "Data2": null
   },
@@ -8468,6 +8820,7 @@
     "Underfamilj": null,
     "Släkte": "Acleris",
     "Art": "CNCLA3113-13",
+    "Alternativ art": "CNCLA3113-13",
     "Data1": "COI",
     "Data2": null
   },
@@ -8492,6 +8845,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "lutipennella",
+    "Alternativ art": "lutipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -8516,6 +8870,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vestianella",
+    "Alternativ art": "vestianella",
     "Data1": "COI",
     "Data2": null
   },
@@ -8540,6 +8895,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "IBILP3126-22",
+    "Alternativ art": "IBILP3126-22",
     "Data1": "COI",
     "Data2": null
   },
@@ -8564,6 +8920,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "sp.SL1179",
+    "Alternativ art": "sp.SL1179",
     "Data1": "COI",
     "Data2": null
   },
@@ -8588,6 +8945,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "argentula",
+    "Alternativ art": "argentula",
     "Data1": "COI",
     "Data2": null
   },
@@ -8612,6 +8970,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "MNAS423-19",
+    "Alternativ art": "MNAS423-19",
     "Data1": "COI",
     "Data2": null
   },
@@ -8636,6 +8995,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ELACA250-10(hackmani)",
+    "Alternativ art": "ELACA250-10(hackmani)",
     "Data1": "COI",
     "Data2": null
   },
@@ -8660,6 +9020,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ELACA250-10(hackmani)",
+    "Alternativ art": "ELACA250-10(hackmani)",
     "Data1": "COI",
     "Data2": null
   },
@@ -8684,6 +9045,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "lithargyrinella",
+    "Alternativ art": "lithargyrinella",
     "Data1": "COI",
     "Data2": null
   },
@@ -8708,6 +9070,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "betulella",
+    "Alternativ art": "betulella",
     "Data1": "COI",
     "Data2": null
   },
@@ -8732,6 +9095,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "arctostaphyli",
+    "Alternativ art": "arctostaphyli",
     "Data1": "COI",
     "Data2": null
   },
@@ -8756,6 +9120,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "caespititiella",
+    "Alternativ art": "caespititiella",
     "Data1": "COI",
     "Data2": null
   },
@@ -8780,6 +9145,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "alticolella",
+    "Alternativ art": "alticolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -8804,6 +9170,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "discordella",
+    "Alternativ art": "discordella",
     "Data1": "COI",
     "Data2": null
   },
@@ -8828,6 +9195,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "serratella",
+    "Alternativ art": "serratella",
     "Data1": "COI",
     "Data2": null
   },
@@ -8852,6 +9220,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "sp.SL1179",
+    "Alternativ art": "sp.SL1179",
     "Data1": "COI",
     "Data2": null
   },
@@ -8876,6 +9245,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "hydrolapathella",
+    "Alternativ art": "hydrolapathella",
     "Data1": "COI",
     "Data2": null
   },
@@ -8900,6 +9270,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "clypeiferella",
+    "Alternativ art": "clypeiferella",
     "Data1": "COI",
     "Data2": null
   },
@@ -8924,6 +9295,7 @@
     "Underfamilj": "Campopleginae",
     "Släkte": "Diadegma",
     "Art": "sp.SL1180",
+    "Alternativ art": "sp.SL1180",
     "Data1": "COI",
     "Data2": null
   },
@@ -8948,6 +9320,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ABOLA934-15(directella)",
+    "Alternativ art": "ABOLA934-15(directella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -8972,6 +9345,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "pilosae",
+    "Alternativ art": "pilosae",
     "Data1": "COI",
     "Data2": null
   },
@@ -8996,6 +9370,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "taeniipennella",
+    "Alternativ art": "taeniipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -9020,6 +9395,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "glaucicolella",
+    "Alternativ art": "glaucicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -9044,6 +9420,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "glaucicolella",
+    "Alternativ art": "glaucicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -9068,6 +9445,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ELACA250-10(hackmani)",
+    "Alternativ art": "ELACA250-10(hackmani)",
     "Data1": "COI",
     "Data2": null
   },
@@ -9092,6 +9470,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "idaeella",
+    "Alternativ art": "idaeella",
     "Data1": "COI",
     "Data2": null
   },
@@ -9116,6 +9495,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LECOL157-10(asteris)",
+    "Alternativ art": "LECOL157-10(asteris)",
     "Data1": "COI",
     "Data2": null
   },
@@ -9140,6 +9520,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "idaeella",
+    "Alternativ art": "idaeella",
     "Data1": "COI",
     "Data2": null
   },
@@ -9164,6 +9545,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "pilosae",
+    "Alternativ art": "pilosae",
     "Data1": "COI",
     "Data2": null
   },
@@ -9188,6 +9570,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "tamesis",
+    "Alternativ art": "tamesis",
     "Data1": "COI",
     "Data2": null
   },
@@ -9212,6 +9595,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "versurella",
+    "Alternativ art": "versurella",
     "Data1": "COI",
     "Data2": null
   },
@@ -9236,6 +9620,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "tamesis",
+    "Alternativ art": "tamesis",
     "Data1": "COI",
     "Data2": null
   },
@@ -9260,6 +9645,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "dianthi(LEFIB697-10)",
+    "Alternativ art": "dianthi(LEFIB697-10)",
     "Data1": "COI",
     "Data2": null
   },
@@ -9284,6 +9670,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "sternipennella",
+    "Alternativ art": "sternipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -9308,6 +9695,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "idaeella",
+    "Alternativ art": "idaeella",
     "Data1": "COI",
     "Data2": null
   },
@@ -9332,6 +9720,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vacciniella",
+    "Alternativ art": "vacciniella",
     "Data1": "COI",
     "Data2": null
   },
@@ -9356,6 +9745,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LECOL157-10(asteris)",
+    "Alternativ art": "LECOL157-10(asteris)",
     "Data1": "COI",
     "Data2": null
   },
@@ -9380,6 +9770,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "glitzella",
+    "Alternativ art": "glitzella",
     "Data1": "COI",
     "Data2": null
   },
@@ -9404,6 +9795,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "glitzella",
+    "Alternativ art": "glitzella",
     "Data1": "COI",
     "Data2": null
   },
@@ -9428,6 +9820,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "pilosae",
+    "Alternativ art": "pilosae",
     "Data1": "COI",
     "Data2": null
   },
@@ -9452,6 +9845,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "betulella",
+    "Alternativ art": "betulella",
     "Data1": "COI",
     "Data2": null
   },
@@ -9476,6 +9870,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "spinella",
+    "Alternativ art": "spinella",
     "Data1": "COI",
     "Data2": null
   },
@@ -9500,6 +9895,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "taeniipennella",
+    "Alternativ art": "taeniipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -9524,6 +9920,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "succursella",
+    "Alternativ art": "succursella",
     "Data1": "COI",
     "Data2": null
   },
@@ -9548,6 +9945,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vitisella",
+    "Alternativ art": "vitisella",
     "Data1": "COI",
     "Data2": null
   },
@@ -9572,6 +9970,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "idaeella",
+    "Alternativ art": "idaeella",
     "Data1": "COI",
     "Data2": null
   },
@@ -9596,6 +9995,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "gallipennella",
+    "Alternativ art": "gallipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -9620,6 +10020,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "violacea",
+    "Alternativ art": "violacea",
     "Data1": "COI",
     "Data2": null
   },
@@ -9644,6 +10045,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ELACA250-10(hackmani)",
+    "Alternativ art": "ELACA250-10(hackmani)",
     "Data1": "COI",
     "Data2": null
   },
@@ -9668,6 +10070,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "pilosae",
+    "Alternativ art": "pilosae",
     "Data1": "COI",
     "Data2": null
   },
@@ -9692,6 +10095,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "serratella",
+    "Alternativ art": "serratella",
     "Data1": "COI",
     "Data2": null
   },
@@ -9716,6 +10120,7 @@
     "Underfamilj": null,
     "Släkte": "Aproaerema",
     "Art": "cinctella",
+    "Alternativ art": "cinctella",
     "Data1": "COI",
     "Data2": null
   },
@@ -9740,6 +10145,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "alcyonipennella",
+    "Alternativ art": "alcyonipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -9764,6 +10170,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ABOLA934-15(directella)",
+    "Alternativ art": "ABOLA934-15(directella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -9788,6 +10195,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "sternipennella",
+    "Alternativ art": "sternipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -9812,6 +10220,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vacciniella",
+    "Alternativ art": "vacciniella",
     "Data1": "COI",
     "Data2": null
   },
@@ -9836,6 +10245,7 @@
     "Underfamilj": null,
     "Släkte": "Amphisbatis",
     "Art": "incongruella",
+    "Alternativ art": "incongruella",
     "Data1": "COI",
     "Data2": null
   },
@@ -9860,6 +10270,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "gallipennella",
+    "Alternativ art": "gallipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -9884,6 +10295,7 @@
     "Underfamilj": "Braconinae",
     "Släkte": "NA",
     "Art": "sp.SL1182",
+    "Alternativ art": "sp.SL1182",
     "Data1": "COI",
     "Data2": null
   },
@@ -9908,6 +10320,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "argentula",
+    "Alternativ art": "argentula",
     "Data1": "COI",
     "Data2": null
   },
@@ -9932,6 +10345,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "violacea",
+    "Alternativ art": "violacea",
     "Data1": "COI",
     "Data2": null
   },
@@ -9956,6 +10370,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "GBMIN27246-13",
+    "Alternativ art": "GBMIN27246-13",
     "Data1": "COI",
     "Data2": null
   },
@@ -9980,6 +10395,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "spinella",
+    "Alternativ art": "spinella",
     "Data1": "COI",
     "Data2": null
   },
@@ -10004,6 +10420,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "alticolella",
+    "Alternativ art": "alticolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -10028,6 +10445,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "glaucicolella",
+    "Alternativ art": "glaucicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -10052,6 +10470,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "discordella",
+    "Alternativ art": "discordella",
     "Data1": "COI",
     "Data2": null
   },
@@ -10076,6 +10495,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "saxicolella",
+    "Alternativ art": "saxicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -10100,6 +10520,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "tanaceti",
+    "Alternativ art": "tanaceti",
     "Data1": "COI",
     "Data2": null
   },
@@ -10124,6 +10545,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "sp.SL1179",
+    "Alternativ art": "sp.SL1179",
     "Data1": "COI",
     "Data2": null
   },
@@ -10148,6 +10570,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "clypeiferella",
+    "Alternativ art": "clypeiferella",
     "Data1": "COI",
     "Data2": null
   },
@@ -10172,6 +10595,7 @@
     "Underfamilj": "Braconinae",
     "Släkte": "Bracon",
     "Art": "CGBTA540-08",
+    "Alternativ art": "CGBTA540-08",
     "Data1": "COI",
     "Data2": null
   },
@@ -10196,6 +10620,7 @@
     "Underfamilj": "Campopleginae",
     "Släkte": "NA",
     "Art": "sp.SL1167",
+    "Alternativ art": "sp.SL1167",
     "Data1": "COI",
     "Data2": null
   },
@@ -10220,6 +10645,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "peri",
+    "Alternativ art": "peri",
     "Data1": "COI",
     "Data2": null
   },
@@ -10244,6 +10670,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "alticolella",
+    "Alternativ art": "alticolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -10268,6 +10695,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "spinella",
+    "Alternativ art": "spinella",
     "Data1": "COI",
     "Data2": null
   },
@@ -10292,6 +10720,7 @@
     "Underfamilj": null,
     "Släkte": "Aproaerema",
     "Art": "cinctella",
+    "Alternativ art": "cinctella",
     "Data1": "COI",
     "Data2": null
   },
@@ -10316,6 +10745,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "succursella",
+    "Alternativ art": "succursella",
     "Data1": "COI",
     "Data2": null
   },
@@ -10340,6 +10770,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "glitzella",
+    "Alternativ art": "glitzella",
     "Data1": "COI",
     "Data2": null
   },
@@ -10364,6 +10795,7 @@
     "Underfamilj": null,
     "Släkte": "Epinotia",
     "Art": "nemorivaga",
+    "Alternativ art": "nemorivaga",
     "Data1": "COI",
     "Data2": null
   },
@@ -10388,6 +10820,7 @@
     "Underfamilj": null,
     "Släkte": "Cochylidia",
     "Art": "implicitana",
+    "Alternativ art": "implicitana",
     "Data1": "COI",
     "Data2": null
   },
@@ -10412,6 +10845,7 @@
     "Underfamilj": "Pimplinae",
     "Släkte": "Itoplectis",
     "Art": "maculator",
+    "Alternativ art": "maculator",
     "Data1": "COI",
     "Data2": null
   },
@@ -10436,6 +10870,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "BSNHM2355-25",
+    "Alternativ art": "BSNHM2355-25",
     "Data1": "COI",
     "Data2": null
   },
@@ -10460,6 +10895,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ELACA250-10(hackmani)",
+    "Alternativ art": "ELACA250-10(hackmani)",
     "Data1": "COI",
     "Data2": null
   },
@@ -10484,6 +10920,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "GBMIN27246-13",
+    "Alternativ art": "GBMIN27246-13",
     "Data1": "COI",
     "Data2": null
   },
@@ -10508,6 +10945,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "FGMLI268-17",
+    "Alternativ art": "FGMLI268-17",
     "Data1": "COI",
     "Data2": null
   },
@@ -10532,6 +10970,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "albidella",
+    "Alternativ art": "albidella",
     "Data1": "COI",
     "Data2": null
   },
@@ -10556,6 +10995,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "succursella",
+    "Alternativ art": "succursella",
     "Data1": "COI",
     "Data2": null
   },
@@ -10580,6 +11020,7 @@
     "Underfamilj": null,
     "Släkte": "Aethes",
     "Art": "kindermanniana",
+    "Alternativ art": "kindermanniana",
     "Data1": "COI",
     "Data2": null
   },
@@ -10604,6 +11045,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "idaeella",
+    "Alternativ art": "idaeella",
     "Data1": "COI",
     "Data2": null
   },
@@ -10628,6 +11070,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "clypeiferella",
+    "Alternativ art": "clypeiferella",
     "Data1": "COI",
     "Data2": null
   },
@@ -10652,6 +11095,7 @@
     "Underfamilj": "Agathidinae",
     "Släkte": "Agathis",
     "Art": "LEFIJ36514-23",
+    "Alternativ art": "LEFIJ36514-23",
     "Data1": "COI",
     "Data2": null
   },
@@ -10676,6 +11120,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "pilosae",
+    "Alternativ art": "pilosae",
     "Data1": "COI",
     "Data2": null
   },
@@ -10700,6 +11145,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "glaucicolella",
+    "Alternativ art": "glaucicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -10724,6 +11170,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "taeniipennella",
+    "Alternativ art": "taeniipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -10748,6 +11195,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "tamesis",
+    "Alternativ art": "tamesis",
     "Data1": "COI",
     "Data2": null
   },
@@ -10772,6 +11220,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "galbulipenella",
+    "Alternativ art": "galbulipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -10796,6 +11245,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "clypeiferella",
+    "Alternativ art": "clypeiferella",
     "Data1": "COI",
     "Data2": null
   },
@@ -10820,6 +11270,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "glitzella",
+    "Alternativ art": "glitzella",
     "Data1": "COI",
     "Data2": null
   },
@@ -10844,6 +11295,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "trochilella",
+    "Alternativ art": "trochilella",
     "Data1": "COI",
     "Data2": null
   },
@@ -10868,6 +11320,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "amellivora",
+    "Alternativ art": "amellivora",
     "Data1": "COI",
     "Data2": null
   },
@@ -10892,6 +11345,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "limosipennella",
+    "Alternativ art": "limosipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -10916,6 +11370,7 @@
     "Underfamilj": "Eulophidae",
     "Släkte": "Miotropis",
     "Art": "unipuncta",
+    "Alternativ art": "unipuncta",
     "Data1": "COI",
     "Data2": null
   },
@@ -10940,6 +11395,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LECOL157-10(asteris)",
+    "Alternativ art": "LECOL157-10(asteris)",
     "Data1": "COI",
     "Data2": null
   },
@@ -10964,6 +11420,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFIK623-10(proterella)",
+    "Alternativ art": "LEFIK623-10(proterella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -10988,6 +11445,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "saxicolella",
+    "Alternativ art": "saxicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -11012,6 +11470,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vitisella",
+    "Alternativ art": "vitisella",
     "Data1": "COI",
     "Data2": null
   },
@@ -11036,6 +11495,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "plumbella",
+    "Alternativ art": "plumbella",
     "Data1": "COI",
     "Data2": null
   },
@@ -11060,6 +11520,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "DEEUR220-11",
+    "Alternativ art": "DEEUR220-11",
     "Data1": "COI",
     "Data2": null
   },
@@ -11084,6 +11545,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "saxicolella",
+    "Alternativ art": "saxicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -11108,6 +11570,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "limosipennella",
+    "Alternativ art": "limosipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -11132,6 +11595,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "limosipennella",
+    "Alternativ art": "limosipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -11156,6 +11620,7 @@
     "Underfamilj": "Microgastrinae",
     "Släkte": "NA",
     "Art": "sp.SL1181",
+    "Alternativ art": "sp.SL1181",
     "Data1": "COI",
     "Data2": null
   },
@@ -11180,6 +11645,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFIK623-10(proterella)",
+    "Alternativ art": "LEFIK623-10(proterella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -11204,6 +11670,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFIK623-10(proterella)",
+    "Alternativ art": "LEFIK623-10(proterella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -11228,6 +11695,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "saxicolella",
+    "Alternativ art": "saxicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -11252,6 +11720,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "glitzella",
+    "Alternativ art": "glitzella",
     "Data1": "COI",
     "Data2": null
   },
@@ -11276,6 +11745,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "serratella",
+    "Alternativ art": "serratella",
     "Data1": "COI",
     "Data2": null
   },
@@ -11300,6 +11770,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "serratella",
+    "Alternativ art": "serratella",
     "Data1": "COI",
     "Data2": null
   },
@@ -11324,6 +11795,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "conyzae",
+    "Alternativ art": "conyzae",
     "Data1": "COI",
     "Data2": null
   },
@@ -11348,6 +11820,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "saxicolella",
+    "Alternativ art": "saxicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -11372,6 +11845,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "FGMLK797-17",
+    "Alternativ art": "FGMLK797-17",
     "Data1": "COI",
     "Data2": null
   },
@@ -11396,6 +11870,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "lithargyrinella",
+    "Alternativ art": "lithargyrinella",
     "Data1": "COI",
     "Data2": null
   },
@@ -11420,6 +11895,7 @@
     "Underfamilj": "Phygadeuontinae",
     "Släkte": "Gelis",
     "Art": "ASGLE491-10",
+    "Alternativ art": "ASGLE491-10",
     "Data1": "COI",
     "Data2": null
   },
@@ -11444,6 +11920,7 @@
     "Underfamilj": null,
     "Släkte": "Incurvaria",
     "Art": "vetulella",
+    "Alternativ art": "vetulella",
     "Data1": "COI",
     "Data2": null
   },
@@ -11468,6 +11945,7 @@
     "Underfamilj": null,
     "Släkte": "Argyroploce",
     "Art": "arbutella",
+    "Alternativ art": "arbutella",
     "Data1": "COI",
     "Data2": null
   },
@@ -11492,6 +11970,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "conyzae",
+    "Alternativ art": "conyzae",
     "Data1": "COI",
     "Data2": null
   },
@@ -11516,6 +11995,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ledi",
+    "Alternativ art": "ledi",
     "Data1": "COI",
     "Data2": null
   },
@@ -11540,6 +12020,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "galbulipenella",
+    "Alternativ art": "galbulipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -11564,6 +12045,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "saxicolella",
+    "Alternativ art": "saxicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -11588,6 +12070,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "FGMLK797-17",
+    "Alternativ art": "FGMLK797-17",
     "Data1": "COI",
     "Data2": null
   },
@@ -11612,6 +12095,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "binderella",
+    "Alternativ art": "binderella",
     "Data1": "COI",
     "Data2": null
   },
@@ -11636,6 +12120,7 @@
     "Underfamilj": "Cheloninae",
     "Släkte": "Adelius",
     "Art": "subfasciatus",
+    "Alternativ art": "subfasciatus",
     "Data1": "COI",
     "Data2": null
   },
@@ -11660,6 +12145,7 @@
     "Underfamilj": null,
     "Släkte": "Incurvaria",
     "Art": "vetulella",
+    "Alternativ art": "vetulella",
     "Data1": "COI",
     "Data2": null
   },
@@ -11684,6 +12170,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFIK623-10(proterella)",
+    "Alternativ art": "LEFIK623-10(proterella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -11708,6 +12195,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "albitarsella",
+    "Alternativ art": "albitarsella",
     "Data1": "COI",
     "Data2": null
   },
@@ -11732,6 +12220,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFIJ22597-21",
+    "Alternativ art": "LEFIJ22597-21",
     "Data1": "COI",
     "Data2": null
   },
@@ -11756,6 +12245,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ledi",
+    "Alternativ art": "ledi",
     "Data1": "COI",
     "Data2": null
   },
@@ -11780,6 +12270,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ledi",
+    "Alternativ art": "ledi",
     "Data1": "COI",
     "Data2": null
   },
@@ -11804,6 +12295,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFIK623-10(proterella)",
+    "Alternativ art": "LEFIK623-10(proterella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -11828,6 +12320,7 @@
     "Underfamilj": null,
     "Släkte": "Mirificarma",
     "Art": "lentiginosella",
+    "Alternativ art": "lentiginosella",
     "Data1": "COI",
     "Data2": null
   },
@@ -11852,6 +12345,7 @@
     "Underfamilj": null,
     "Släkte": "Caryocolum",
     "Art": "tischeriella",
+    "Alternativ art": "tischeriella",
     "Data1": "COI",
     "Data2": null
   },
@@ -11876,6 +12370,7 @@
     "Underfamilj": "Braconinae",
     "Släkte": "Bracon",
     "Art": "CGBTA540-08",
+    "Alternativ art": "CGBTA540-08",
     "Data1": "COI",
     "Data2": null
   },
@@ -11900,6 +12395,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "saxicolella",
+    "Alternativ art": "saxicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -11924,6 +12420,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "saxicolella",
+    "Alternativ art": "saxicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -11948,6 +12445,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "saxicolella",
+    "Alternativ art": "saxicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -11972,6 +12470,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "glitzella",
+    "Alternativ art": "glitzella",
     "Data1": "COI",
     "Data2": null
   },
@@ -11996,6 +12495,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "DEEUR220-11",
+    "Alternativ art": "DEEUR220-11",
     "Data1": "COI",
     "Data2": null
   },
@@ -12020,6 +12520,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "follicularis",
+    "Alternativ art": "follicularis",
     "Data1": "COI",
     "Data2": null
   },
@@ -12044,6 +12545,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ledi",
+    "Alternativ art": "ledi",
     "Data1": "COI",
     "Data2": null
   },
@@ -12068,6 +12570,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEPRU036-24(directella)",
+    "Alternativ art": "LEPRU036-24(directella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -12092,6 +12595,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFIK623-10(proterella)",
+    "Alternativ art": "LEFIK623-10(proterella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -12116,6 +12620,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFIJ22597-21",
+    "Alternativ art": "LEFIJ22597-21",
     "Data1": "COI",
     "Data2": null
   },
@@ -12140,6 +12645,7 @@
     "Underfamilj": "Eulophidae",
     "Släkte": "Miotropis",
     "Art": "unipuncta",
+    "Alternativ art": "unipuncta",
     "Data1": "COI",
     "Data2": null
   },
@@ -12164,6 +12670,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFIK623-10(proterella)",
+    "Alternativ art": "LEFIK623-10(proterella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -12188,6 +12695,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "saxicolella",
+    "Alternativ art": "saxicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -12212,6 +12720,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vacciniella",
+    "Alternativ art": "vacciniella",
     "Data1": "COI",
     "Data2": null
   },
@@ -12236,6 +12745,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "arctostaphyli",
+    "Alternativ art": "arctostaphyli",
     "Data1": "COI",
     "Data2": null
   },
@@ -12260,6 +12770,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "plumbella",
+    "Alternativ art": "plumbella",
     "Data1": "COI",
     "Data2": null
   },
@@ -12284,6 +12795,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "follicularis",
+    "Alternativ art": "follicularis",
     "Data1": "COI",
     "Data2": null
   },
@@ -12308,6 +12820,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFIK623-10(proterella)",
+    "Alternativ art": "LEFIK623-10(proterella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -12332,6 +12845,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "serratella",
+    "Alternativ art": "serratella",
     "Data1": "COI",
     "Data2": null
   },
@@ -12356,6 +12870,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vitisella",
+    "Alternativ art": "vitisella",
     "Data1": "COI",
     "Data2": null
   },
@@ -12380,6 +12895,7 @@
     "Underfamilj": "Phygadeuontinae",
     "Släkte": "Gelis",
     "Art": "agilis",
+    "Alternativ art": "agilis",
     "Data1": "COI",
     "Data2": null
   },
@@ -12404,6 +12920,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "saxicolella",
+    "Alternativ art": "saxicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -12428,6 +12945,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFIK623-10(proterella)",
+    "Alternativ art": "LEFIK623-10(proterella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -12452,6 +12970,7 @@
     "Underfamilj": null,
     "Släkte": "Epinotia",
     "Art": "nemorivaga",
+    "Alternativ art": "nemorivaga",
     "Data1": "COI",
     "Data2": null
   },
@@ -12476,6 +12995,7 @@
     "Underfamilj": null,
     "Släkte": "Fomoria",
     "Art": "weaveri",
+    "Alternativ art": "weaveri",
     "Data1": "COI",
     "Data2": null
   },
@@ -12500,6 +13020,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "alcyonipennella",
+    "Alternativ art": "alcyonipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -12524,6 +13045,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "conyzae",
+    "Alternativ art": "conyzae",
     "Data1": "COI",
     "Data2": null
   },
@@ -12548,6 +13070,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "follicularis",
+    "Alternativ art": "follicularis",
     "Data1": "COI",
     "Data2": null
   },
@@ -12572,6 +13095,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "FGMLD543-13",
+    "Alternativ art": "FGMLD543-13",
     "Data1": "COI",
     "Data2": null
   },
@@ -12596,6 +13120,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "alcyonipennella",
+    "Alternativ art": "alcyonipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -12620,6 +13145,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "adspersella",
+    "Alternativ art": "adspersella",
     "Data1": "COI",
     "Data2": null
   },
@@ -12644,6 +13170,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ABOLA934-15(directella)",
+    "Alternativ art": "ABOLA934-15(directella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -12668,6 +13195,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFIK623-10(proterella)",
+    "Alternativ art": "LEFIK623-10(proterella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -12692,6 +13220,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFIK623-10(proterella)",
+    "Alternativ art": "LEFIK623-10(proterella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -12716,6 +13245,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vacciniella",
+    "Alternativ art": "vacciniella",
     "Data1": "COI",
     "Data2": null
   },
@@ -12740,6 +13270,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "sp.SL1166",
+    "Alternativ art": "sp.SL1166",
     "Data1": "COI",
     "Data2": null
   },
@@ -12764,6 +13295,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "sp.SL1183",
+    "Alternativ art": "sp.SL1183",
     "Data1": "COI",
     "Data2": null
   },
@@ -12788,6 +13320,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "glitzella",
+    "Alternativ art": "glitzella",
     "Data1": "COI",
     "Data2": null
   },
@@ -12812,6 +13345,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "limosipennella",
+    "Alternativ art": "limosipennella",
     "Data1": "COI",
     "Data2": null
   },
@@ -12836,6 +13370,7 @@
     "Underfamilj": "Phygadeuontinae",
     "Släkte": "Gelis",
     "Art": "agilis",
+    "Alternativ art": "agilis",
     "Data1": "COI",
     "Data2": null
   },
@@ -12860,6 +13395,7 @@
     "Underfamilj": "Orgilinae",
     "Släkte": "Orgilus",
     "Art": "CNWBG2199-13",
+    "Alternativ art": "CNWBG2199-13",
     "Data1": "COI",
     "Data2": null
   },
@@ -12884,6 +13420,7 @@
     "Underfamilj": "Braconinae",
     "Släkte": "Bracon",
     "Art": "CGBTA540-08",
+    "Alternativ art": "CGBTA540-08",
     "Data1": "COI",
     "Data2": null
   },
@@ -12908,6 +13445,7 @@
     "Underfamilj": "Campopleginae",
     "Släkte": "Diadegma",
     "Art": "LEFIJ15955-21",
+    "Alternativ art": "LEFIJ15955-21",
     "Data1": "COI",
     "Data2": null
   },
@@ -12932,6 +13470,7 @@
     "Underfamilj": "Campopleginae",
     "Släkte": "NA",
     "Art": "COLHH1388-18",
+    "Alternativ art": "COLHH1388-18",
     "Data1": "COI",
     "Data2": null
   },
@@ -12956,6 +13495,7 @@
     "Underfamilj": "Phygadeuontinae",
     "Släkte": "Gelis",
     "Art": "spurius",
+    "Alternativ art": "spurius",
     "Data1": "COI",
     "Data2": null
   },
@@ -12980,6 +13520,7 @@
     "Underfamilj": "Microgastrinae",
     "Släkte": "Dolichogenidea",
     "Art": "GBDTA916-21",
+    "Alternativ art": "GBDTA916-21",
     "Data1": "COI",
     "Data2": null
   },
@@ -13004,6 +13545,7 @@
     "Underfamilj": "Orgilinae",
     "Släkte": "Orgilus",
     "Art": "CNWBG2199-13",
+    "Alternativ art": "CNWBG2199-13",
     "Data1": "COI",
     "Data2": null
   },
@@ -13028,6 +13570,7 @@
     "Underfamilj": "Agathidinae",
     "Släkte": "Agathis",
     "Art": "LEFIJ36514-23",
+    "Alternativ art": "LEFIJ36514-23",
     "Data1": "COI",
     "Data2": null
   },
@@ -13052,6 +13595,7 @@
     "Underfamilj": "Pimplinae",
     "Släkte": "Scambus",
     "Art": "LMPAR185-16",
+    "Alternativ art": "LMPAR185-16",
     "Data1": "COI",
     "Data2": null
   },
@@ -13076,6 +13620,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "clypeiferella",
+    "Alternativ art": "clypeiferella",
     "Data1": "COI",
     "Data2": null
   },
@@ -13100,6 +13645,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "clypeiferella",
+    "Alternativ art": "clypeiferella",
     "Data1": "COI",
     "Data2": null
   },
@@ -13124,6 +13670,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vacciniella",
+    "Alternativ art": "vacciniella",
     "Data1": "COI",
     "Data2": null
   },
@@ -13148,6 +13695,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "clypeiferella",
+    "Alternativ art": "clypeiferella",
     "Data1": "COI",
     "Data2": null
   },
@@ -13172,6 +13720,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "AKLEP134-22(atriplicis/cervinella)",
+    "Alternativ art": "AKLEP134-22(atriplicis/cervinella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -13196,6 +13745,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "saxicolella",
+    "Alternativ art": "saxicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -13220,6 +13770,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "clypeiferella",
+    "Alternativ art": "clypeiferella",
     "Data1": "COI",
     "Data2": null
   },
@@ -13244,6 +13795,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "adspersella",
+    "Alternativ art": "adspersella",
     "Data1": "COI",
     "Data2": null
   },
@@ -13268,6 +13820,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "clypeiferella",
+    "Alternativ art": "clypeiferella",
     "Data1": "COI",
     "Data2": null
   },
@@ -13292,6 +13845,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFIK623-10(proterella)",
+    "Alternativ art": "LEFIK623-10(proterella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -13316,6 +13870,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vacciniella",
+    "Alternativ art": "vacciniella",
     "Data1": "COI",
     "Data2": null
   },
@@ -13340,6 +13895,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "tamesis",
+    "Alternativ art": "tamesis",
     "Data1": "COI",
     "Data2": null
   },
@@ -13364,6 +13920,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vacciniella",
+    "Alternativ art": "vacciniella",
     "Data1": "COI",
     "Data2": null
   },
@@ -13388,6 +13945,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vestianella",
+    "Alternativ art": "vestianella",
     "Data1": "COI",
     "Data2": null
   },
@@ -13412,6 +13970,7 @@
     "Underfamilj": "Phygadeuontinae",
     "Släkte": "Gelis",
     "Art": "agilis",
+    "Alternativ art": "agilis",
     "Data1": "COI",
     "Data2": null
   },
@@ -13436,6 +13995,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "albidella",
+    "Alternativ art": "albidella",
     "Data1": "COI",
     "Data2": null
   },
@@ -13460,6 +14020,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "trochilella",
+    "Alternativ art": "trochilella",
     "Data1": "COI",
     "Data2": null
   },
@@ -13484,6 +14045,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "glaucicolella",
+    "Alternativ art": "glaucicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -13508,6 +14070,7 @@
     "Underfamilj": "Pteromalidae",
     "Släkte": "Pteromalus",
     "Art": "NOPRA267-15",
+    "Alternativ art": "NOPRA267-15",
     "Data1": "COI",
     "Data2": null
   },
@@ -13532,6 +14095,7 @@
     "Underfamilj": "Agathidinae",
     "Släkte": "Agathis",
     "Art": "LEFIJ36492-23",
+    "Alternativ art": "LEFIJ36492-23",
     "Data1": "COI",
     "Data2": null
   },
@@ -13556,6 +14120,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ABOLA934-15(directella)",
+    "Alternativ art": "ABOLA934-15(directella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -13580,6 +14145,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "saxicolella",
+    "Alternativ art": "saxicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -13604,6 +14170,7 @@
     "Underfamilj": "Phygadeuontinae",
     "Släkte": "Gelis",
     "Art": "agilis",
+    "Alternativ art": "agilis",
     "Data1": "COI",
     "Data2": null
   },
@@ -13628,6 +14195,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LEFIK623-10(proterella)",
+    "Alternativ art": "LEFIK623-10(proterella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -13652,6 +14220,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "adspersella",
+    "Alternativ art": "adspersella",
     "Data1": "COI",
     "Data2": null
   },
@@ -13676,6 +14245,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ELACA250-10(hackmani)",
+    "Alternativ art": "ELACA250-10(hackmani)",
     "Data1": "COI",
     "Data2": null
   },
@@ -13700,6 +14270,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "saxicolella",
+    "Alternativ art": "saxicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -13724,6 +14295,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "clypeiferella",
+    "Alternativ art": "clypeiferella",
     "Data1": "COI",
     "Data2": null
   },
@@ -13748,6 +14320,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "trochilella",
+    "Alternativ art": "trochilella",
     "Data1": "COI",
     "Data2": null
   },
@@ -13772,6 +14345,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "ABOLA934-15(directella)",
+    "Alternativ art": "ABOLA934-15(directella)",
     "Data1": "COI",
     "Data2": null
   },
@@ -13796,6 +14370,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "saxicolella",
+    "Alternativ art": "saxicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -13820,6 +14395,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "versurella",
+    "Alternativ art": "versurella",
     "Data1": "COI",
     "Data2": null
   },
@@ -13844,6 +14420,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "FGMLI268-17",
+    "Alternativ art": "FGMLI268-17",
     "Data1": "COI",
     "Data2": null
   },
@@ -13868,6 +14445,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "saxicolella",
+    "Alternativ art": "saxicolella",
     "Data1": "COI",
     "Data2": null
   },
@@ -13892,6 +14470,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "tamesis",
+    "Alternativ art": "tamesis",
     "Data1": "COI",
     "Data2": null
   },
@@ -13916,6 +14495,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "LECOL157-10(asteris)",
+    "Alternativ art": "LECOL157-10(asteris)",
     "Data1": "COI",
     "Data2": null
   },
@@ -13940,6 +14520,7 @@
     "Underfamilj": null,
     "Släkte": "Coleophora",
     "Art": "vacciniella",
+    "Alternativ art": "vacciniella",
     "Data1": "COI",
     "Data2": null
   }
