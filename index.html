@@ -95,6 +95,15 @@
   }
   ul.species-rows.nested li { margin-bottom: 4px; }
   ul.species-rows li.hl, ul.species-rows li.sp-group.hl { border-color: var(--accent); background: var(--accent-soft); }
+  .ind-table { width: 100%; border-collapse: collapse; font-size: 13px; margin: 4px 0 18px; }
+  .ind-table th { text-align: left; color: var(--muted); font-weight: 600; padding: 4px 10px; border-bottom: 2px solid var(--border); white-space: nowrap; }
+  .ind-table td { padding: 4px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  .ind-table tbody tr:hover { background: var(--accent-soft); }
+  .ind-table td.nowrap { white-space: nowrap; }
+  .ind-table .none { color: var(--muted); }
+  .ind-table tr.grp th { background: #f4f5f7; border-bottom: 1px solid var(--border); padding: 6px 10px; color: var(--text); }
+  .ind-table tr.grp th span { color: var(--muted); font-weight: 400; font-size: 12px; margin-left: 6px; }
+  .ind-table tr.grp:hover { background: none; }
   .chart-note { color: var(--muted); font-size: 12px; margin: 0 0 8px; }
   .plot-wrap { position: relative; }
   .plot-wrap svg { display: block; width: 100%; height: auto; }
@@ -1162,6 +1171,35 @@
     return (nearCache[sp.slug] = res);
   }
 
+  // All individuals of a species in one table (top of the species page), grouped under a divider row per
+  // BIN, or per Alternativ art when the individual has no BIN (BINs first, then alt. art, then neither).
+  function individualsTable(members, binOfRec) {
+    var cmp = function (a, b) { return a.localeCompare(b, "sv", { numeric: true }); };
+    var groups = {}, order = [];
+    members.forEach(function (r) {
+      var bin = binOfRec(r), key = bin ? "b" + bin : r["Alternativ art"] ? "a" + r["Alternativ art"] : "";
+      if (!groups[key]) { groups[key] = []; order.push(key); }
+      groups[key].push(r);
+    });
+    var rank = function (k) { return k.charAt(0) === "b" ? 0 : k.charAt(0) === "a" ? 1 : 2; };
+    order.sort(function (a, b) { return rank(a) - rank(b) || cmp(a, b); });
+    var body = order.map(function (k) {
+      var label = k.charAt(0) === "b" ? refBinLink(k.slice(1)) : k.charAt(0) === "a" ? esc(k.slice(1)) : '<span class="none">Ingen BIN / alternativ art</span>';
+      var n = groups[k].length;
+      return '<tr class="grp"><th colspan="4">' + label + " <span>" + n + (n === 1 ? " individ" : " individer") + "</span></th></tr>" +
+        groups[k].sort(function (a, b) {
+          return cmp(a["Samlings-nummer"] || a["ID"] || "", b["Samlings-nummer"] || b["ID"] || "");
+        }).map(function (r) {
+          var place = [r["Lokalnamn"], r["Provins"]].filter(Boolean).join(", ");
+          return '<tr><td class="nowrap"><a href="#/i/' + encodeURIComponent(r.__slug) + '">' + esc(r["Samlings-nummer"] || r["ID"] || "—") + "</a></td>" +
+            "<td>" + esc(place) + '</td><td class="nowrap">' + esc(r["Startdatum"] || "") + "</td>" +
+            "<td>" + esc([r["Stadie"], r["Kön"]].filter(Boolean).join(" ")) + "</td></tr>";
+        }).join("");
+    }).join("");
+    return '<table class="ind-table"><thead><tr><th>Samlingsnummer</th><th>Lokal</th><th>Startdatum</th><th>Stadie / kön</th></tr></thead><tbody>' +
+      body + "</tbody></table>";
+  }
+
   function renderSpecies(sp, others) {
     var samePage = speciesShown === sp.slug;
     if (!samePage) { nearQuery = ""; openGroups = {}; }
@@ -1301,6 +1339,7 @@
         '<div class="subtitle">' + esc(common) + (common ? " · " : "") + members.length +
           (members.length === 1 ? " individ" : " individer") +
           (hasSpeciesRef(sp) ? ' · <a class="species-link" href="' + speciesRefHash(sp) + '">Visa referensdata →</a>' : "") + "</div>" +
+        individualsTable(members, binOfRec) +
         '<div class="detail-grid">' +
           '<div class="detail-main">' + (nMain ? hist : "") + rows + speciesRefHtml(sp) + "</div>" +
           (plot || near ? '<aside class="detail-side">' + plot + near + "</aside>" : "") +
