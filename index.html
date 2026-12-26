@@ -196,6 +196,9 @@
   .hist .hbar { cursor: pointer; }
   .hist .bar { fill: #2a78d6; }
   .hist .hbar:hover .bar, .hist .hbar.hl .bar { fill: #1d5fae; }
+  #hist-legend { margin: -8px 0 14px; }
+  #hist-legend .lg { cursor: default; }
+  .hist .hbar:hover .bar.seg, .hist .hbar.hl .bar.seg { filter: brightness(0.85); }
   .hist .bar.own { fill: #eb6834; }
   .hist .bar.own.binown { fill: #222; }
   .hist .hbar:hover .bar.own.binown, .hist .hbar.hl .bar.own.binown { fill: #555; }
@@ -1179,18 +1182,38 @@
 
   // All individuals of a species in one table (top of the species page), grouped under a divider row per
   // BIN, or per Alternativ art when the individual has no BIN (BINs first, then alt. art, then neither).
-  function individualsTable(members, binOfRec) {
+  // The grouping used by the individuals table and the histogram's colours: BIN, else Alternativ art, else none.
+  // -> { keyOf(r), order: keys (BINs, then alt. art, then none), groups: key -> members, color(k), label(k) html }
+  function groupingOf(members, binOfRec) {
     var cmp = function (a, b) { return a.localeCompare(b, "sv", { numeric: true }); };
     var groups = {}, order = [];
+    function keyOf(r) { var bin = binOfRec(r); return bin ? "b" + bin : r["Alternativ art"] ? "a" + r["Alternativ art"] : ""; }
     members.forEach(function (r) {
-      var bin = binOfRec(r), key = bin ? "b" + bin : r["Alternativ art"] ? "a" + r["Alternativ art"] : "";
+      var key = keyOf(r);
       if (!groups[key]) { groups[key] = []; order.push(key); }
       groups[key].push(r);
     });
     var rank = function (k) { return k.charAt(0) === "b" ? 0 : k.charAt(0) === "a" ? 1 : 2; };
     order.sort(function (a, b) { return rank(a) - rank(b) || cmp(a, b); });
+    var named = order.filter(function (k) { return k; });
+    return {
+      keyOf: keyOf, order: order, groups: groups,
+      color: function (k) {
+        if (!k) return REF_NONE;
+        var i = named.indexOf(k);
+        return i < REF_COLORS.length ? REF_COLORS[i] : REF_OTHER;
+      },
+      label: function (k) {
+        return k.charAt(0) === "b" ? refBinLink(k.slice(1)) : k.charAt(0) === "a" ? esc(k.slice(1)) : '<span class="none">Ingen BIN / alternativ art</span>';
+      },
+      text: function (k) { return k ? k.slice(1) : "Ingen BIN / alternativ art"; }
+    };
+  }
+  function individualsTable(members, binOfRec, grp) {
+    var cmp = function (a, b) { return a.localeCompare(b, "sv", { numeric: true }); };
+    var groups = grp.groups, order = grp.order;
     var body = order.map(function (k) {
-      var label = k.charAt(0) === "b" ? refBinLink(k.slice(1)) : k.charAt(0) === "a" ? esc(k.slice(1)) : '<span class="none">Ingen BIN / alternativ art</span>';
+      var label = (order.length > 1 ? '<span class="sw-dot" style="background:' + grp.color(k) + '"></span>' : "") + grp.label(k);
       var n = groups[k].length;
       return '<tr class="grp"><th colspan="4">' + label + " <span>" + n + (n === 1 ? " individ" : " individer") + "</span></th></tr>" +
         groups[k].sort(function (a, b) {
@@ -1218,13 +1241,18 @@
       return x < y ? -1 : x > y ? 1 : 0;
     });
     var groups = coiGroups(members, 0), gOf = {};
+    var grp = groupingOf(members, function (r) { return ((window.DNA_REF_SUMMARY || {})[r.__slug] || {}).bin || ""; });
     groups.forEach(function (g, gi) { g.members.forEach(function (r) { gOf[r.__slug] = gi; }); });
     var nNoCoi = members.length - Object.keys(gOf).length, nMain = groups.length;
     var hist = '<div class="seq-header"><h3>Fördelning av COI-varianter</h3>' +
       (hasSpeciesRef(sp) ? '<a class="tree-link" href="' + speciesHistHash(sp) + '">Med BOLD-data →</a>' : "") + "</div>" +
       '<div class="chart-note">En stapel per antal bp som skiljer från den vanligaste COI-varianten (längst till vänster; N ignoreras). ' +
-      "Höjden är andel av individerna, siffran antal. X-axeln är fast (0–10 % skillnad), så avståndet säger hur stor skillnaden verkligen är.</div>" +
-      '<div class="plot-wrap hist"><div id="hist"></div><div class="tip" id="hist-tip" hidden></div></div>';
+      "Höjden är andel av individerna, siffran antal. X-axeln är 0–5 % skillnad, eller upp till artens största skillnad om den är större, så avståndet säger hur stor skillnaden är.</div>" +
+      '<div class="plot-wrap hist"><div id="hist"></div><div class="tip" id="hist-tip" hidden></div></div>' +
+      '<div class="legend-sp" id="hist-legend"></div>' +
+      '<div class="ctl"><span class="lbl">Gruppera lika</span>' +
+        '<input type="range" id="hist-group" min="0" max="' + REF_GROUP_MAX + '" step="1" value="1">' +
+        '<span class="ctl-val" id="hist-group-val"></span></div>';
     // Groups of the main species come first, so the rows' data-g indices stay valid.
     others.forEach(function (o, k) { groups = groups.concat(coiGroups(o.members, k + 1)); });
 
@@ -1345,7 +1373,7 @@
         '<div class="subtitle">' + esc(common) + (common ? " · " : "") + members.length +
           (members.length === 1 ? " individ" : " individer") +
           (hasSpeciesRef(sp) ? ' · <a class="species-link" href="' + speciesRefHash(sp) + '">Visa referensdata →</a>' : "") + "</div>" +
-        individualsTable(members, binOfRec) +
+        individualsTable(members, binOfRec, grp) +
         '<div class="detail-grid">' +
           '<div class="detail-main">' + (nMain ? hist : "") + rows + speciesRefHtml(sp) + "</div>" +
           (plot || near ? '<aside class="detail-side">' + plot + near + "</aside>" : "") +
@@ -1387,7 +1415,7 @@
       var allNames = [sp].concat(others).map(function (s) { return s.name; });
       var hl = drawScatter(groups, items, allNames);
       if (groups.length >= 3) drawTree(groups, allNames, hl);
-      drawHist(groups.slice(0, nMain), hl);
+      drawHist(groups.slice(0, nMain), hl, grp);
     }
     if (near) setupNearest(sp, others);
     if (!samePage) window.scrollTo(0, 0);
@@ -1705,7 +1733,35 @@
   // Bar chart of one species' COI variants, same logic as the BIN page's: the commonest variant sits at
   // x = 0, variants the same number of bp from it are one bar, placed on a fixed x scale (% difference
   // from the commonest, 0-10 %); bar height = share of the individuals.
-  function drawHist(groups, hl) {
+  // "Gruppera lika": variants within <= gbp bp of each other (single linkage) are merged into one before the bars are made.
+  function drawHist(groups0, hl, grp) {
+    var N0 = groups0.length, DM = [], a, b;
+    for (a = 0; a < N0; a++) { DM[a] = []; for (b = 0; b < N0; b++) DM[a][b] = a === b ? 0 : coiIdentity(groups0[a].members[0]["COI"], groups0[b].members[0]["COI"]).diffs; }
+    function merged(gbp) {
+      var par = groups0.map(function (_, k) { return k; });
+      function find(k) { while (par[k] !== k) k = par[k] = par[par[k]]; return k; }
+      if (gbp > 0) for (a = 0; a < N0; a++) for (b = a + 1; b < N0; b++) if (DM[a][b] <= gbp) par[find(a)] = find(b);
+      var by = {}, out = [];
+      groups0.forEach(function (g, k) { var r = find(k); if (!by[r]) out.push(by[r] = []); by[r].push(k); });
+      return out.map(function (ks) {
+        var rep = ks.slice().sort(function (x, y) { return groups0[y].members.length - groups0[x].members.length; })[0];
+        var ms = groups0[rep].members.slice();
+        ks.forEach(function (k) { if (k !== rep) ms = ms.concat(groups0[k].members); });
+        return { members: ms, ks: ks };
+      });
+    }
+    var gbpStart = 1, ctl = document.getElementById("hist-group");
+    drawHistBars(merged(gbpStart), hl, grp);
+    if (ctl) {
+      ctl.value = gbpStart;
+      document.getElementById("hist-group-val").textContent = "≤ " + gbpStart + " bp";
+      ctl.addEventListener("input", function () {
+        document.getElementById("hist-group-val").textContent = this.value > 0 ? "≤ " + this.value + " bp" : "Av";
+        drawHistBars(merged(+this.value), hl, grp);
+      });
+    }
+  }
+  function drawHistBars(groups, hl, grp) {
     var N = groups.length, i, topG = 0;
     for (i = 1; i < N; i++) if (groups[i].members.length > groups[topG].members.length) topG = i;
     var byD = {}, bars0 = [], totalInd = 0;
@@ -1713,9 +1769,10 @@
       var id = k === topG ? { diffs: 0, pct: 100 } : coiIdentity(groups[topG].members[0]["COI"], g.members[0]["COI"]);
       var d = id.diffs, c = g.members.length;
       totalInd += c;
-      if (!byD[d]) { byD[d] = { d: d, ks: [], ms: [], w: 0, sum: 0 }; bars0.push(byD[d]); }
-      byD[d].ks.push(k);
+      if (!byD[d]) { byD[d] = { d: d, ks: [], ms: [], w: 0, sum: 0, by: {} }; bars0.push(byD[d]); }
+      byD[d].ks = byD[d].ks.concat(g.ks);
       byD[d].ms = byD[d].ms.concat(g.members);
+      g.members.forEach(function (r) { var gk = grp.keyOf(r); byD[d].by[gk] = (byD[d].by[gk] || 0) + 1; });
       byD[d].w += c; byD[d].sum += c * (100 - id.pct);
     });
     bars0.sort(function (a, b) { return a.d - b.d; });
@@ -1723,7 +1780,7 @@
     bars0.forEach(function (b) { b.p = b.d ? b.sum / b.w : 0; });
 
     var W = 420, H = 206, L = 34, R = 10, T = 18, B = 50, PW = W - L - R, PH = H - T - B;
-    var xMax = Math.max(10, Math.ceil(bars0[n - 1].p / 5) * 5), bw = 6, px = [0];
+    var xMax = Math.max(5, Math.ceil(bars0[n - 1].p)), bw = 6, px = [0]; // 0-5 % unless the spread is larger
     for (i = 1; i < n; i++) px.push(Math.max(px[i - 1] + bw + 1, bars0[i].p / xMax * (PW - bw)));
     if (px[n - 1] > PW - bw) { var f = (PW - bw) / px[n - 1]; px = px.map(function (v) { return v * f; }); }
     function cx(k) { return n > 1 ? L + bw / 2 + px[k] : L + bw / 2; }
@@ -1738,11 +1795,12 @@
         '<text class="ax" x="' + (L - 6) + '" y="' + y(v).toFixed(1) + '" dy="0.35em">' + v + " %</text>";
     }
     var xTicks = "", xv;
-    for (xv = 0; xv <= xMax; xv += xMax > 10 ? 5 : 2) {
+    for (xv = 0; xv <= xMax; xv += xMax > 10 ? 5 : xMax > 5 ? 2 : 1) {
       var tx = (L + bw / 2 + xv / xMax * (PW - bw)).toFixed(1);
       xTicks += '<line class="grid" x1="' + tx + '" x2="' + tx + '" y1="' + y(0) + '" y2="' + (y(0) + 4) + '"/>' +
         '<text class="ax" x="' + tx + '" y="' + (y(0) + 16) + '" style="text-anchor:middle">' + xv + " %</text>";
     }
+    var multi = grp.order.length > 1;
     var bars = bars0.map(function (bk, idx) {
       var c = bk.ms.length, x0 = cx(idx) - bw / 2, y0 = y(share(c)), yb = y(0);
       var r = Math.min(4, bw / 2, yb - y0);
@@ -1753,9 +1811,19 @@
         "H" + (x0 + bw - r).toFixed(1) +
         "Q" + (x0 + bw).toFixed(1) + "," + y0.toFixed(1) + " " + (x0 + bw).toFixed(1) + "," + (y0 + r).toFixed(1) +
         "V" + yb + "Z";
+      var barSvg;
+      if (multi) { // stacked by group: the bar's rounded outline clips the coloured segments
+        var acc = 0, segs = "";
+        grp.order.forEach(function (k) {
+          var cnt = bk.by[k]; if (!cnt) return;
+          var ya = y(share(acc)), yc = y(share(acc + cnt)); acc += cnt;
+          segs += '<rect x="' + x0.toFixed(1) + '" width="' + bw + '" y="' + yc.toFixed(1) + '" height="' + (ya - yc + 0.4).toFixed(1) + '" fill="' + grp.color(k) + '"/>';
+        });
+        barSvg = '<clipPath id="hc' + idx + '"><path d="' + d + '"/></clipPath><g class="bar seg" clip-path="url(#hc' + idx + ')">' + segs + "</g>";
+      } else barSvg = '<path class="bar" d="' + d + '"' + (grp.order.length ? ' style="fill:' + grp.color(grp.order[0]) + '"' : "") + "/>";
       return '<g class="hbar" data-ks=" ' + bk.ks.join(" ") + ' " data-i="' + idx + '">' +
         '<rect class="hit" x="' + (cx(idx) - hl0).toFixed(1) + '" y="' + T + '" width="' + (hl0 + hr0).toFixed(1) + '" height="' + PH + '"/>' +
-        '<path class="bar" d="' + d + '"/>' +
+        barSvg +
         (Math.min(hl0, hr0) >= 7 ? '<text class="cnt" x="' + cx(idx).toFixed(1) + '" y="' + (y0 - 5).toFixed(1) + '">' + c + "</text>" : "") +
         "</g>";
     }).join("");
@@ -1774,6 +1842,10 @@
       ' unika COI-varianter">' + grid + xTicks + gapLbl + bars +
       '<line class="base" x1="' + L + '" x2="' + (W - R) + '" y1="' + y(0) + '" y2="' + y(0) + '"/></svg>';
 
+    var lg = document.getElementById("hist-legend");
+    if (lg) lg.innerHTML = multi ? grp.order.map(function (k) {
+      return '<span class="lg"><span class="sw-dot" style="background:' + grp.color(k) + '"></span>' + grp.label(k) + "</span>";
+    }).join("") : "";
     var tip = document.getElementById("hist-tip"), wrap = el.parentNode;
     Array.prototype.forEach.call(el.querySelectorAll("g.hbar"), function (g) {
       var idx = +g.getAttribute("data-i"), bk = bars0[idx], ms = bk.ms;
@@ -1784,6 +1856,9 @@
             return "<div>" + esc([r["Samlings-nummer"] || r["ID"], r["Provins"]].filter(Boolean).join(" · ")) + "</div>";
           }).join("") + (ms.length > 8 ? "<div>+" + (ms.length - 8) + " till</div>" : "") +
           "<div>" + fmtShare(share(ms.length)) + " av individerna" + (idx ? " · " + bk.d + " bp (" + fmt(bk.p) + ") från vanligaste varianten" : " · vanligaste varianten") + "</div>" +
+          (multi ? "<div>" + grp.order.filter(function (k) { return bk.by[k]; }).map(function (k) {
+            return '<span class="sw-dot" style="background:' + grp.color(k) + '"></span>' + esc(grp.text(k)) + " " + bk.by[k];
+          }).join(" · ") + "</div>" : "") +
           (bk.ks.length > 1 ? "<div>" + bk.ks.length + " olika varianter</div>" : "") + touchHint(touch);
       }, function () { g.classList.remove("hl"); bk.ks.forEach(function (k) { hl(k, false); }); }, function () { goDetail(ms[0]); });
     });
