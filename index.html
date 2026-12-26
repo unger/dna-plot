@@ -182,7 +182,8 @@
   a.sort-btn, a.back { text-decoration: none; }
   .near-q:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
   ul.near-rows li.sel { border-color: var(--accent); background: var(--accent-soft); }
-  .plot-wrap .pt:hover, .plot-wrap .pt.hl { stroke: var(--text); }
+  .plot-wrap .pt:hover, .plot-wrap .pt.hl { stroke: var(--text) !important; }
+  .tree .leaf:hover circle, .tree .leaf.hl circle { stroke: var(--text) !important; stroke-width: 2 !important; }
   .plot-wrap .pt-n { fill: #fff; font: 600 10px/1 -apple-system, "Segoe UI", sans-serif; text-anchor: middle; pointer-events: none; }
   .plot-wrap .sbar { stroke: var(--muted); stroke-width: 2; }
   .plot-wrap .sbar-t { fill: var(--muted); font-size: 11px; }
@@ -1252,75 +1253,13 @@
       '<div class="legend-sp" id="hist-legend"></div>' +
       '<div class="ctl"><span class="lbl">Gruppera lika</span>' +
         '<input type="range" id="hist-group" min="0" max="' + REF_GROUP_MAX + '" step="1" value="1">' +
-        '<span class="ctl-val" id="hist-group-val"></span></div>';
+        '<span class="ctl-val" id="hist-group-val"></span></div>' +
+      '<div id="hist-list"></div>';
     // Groups of the main species come first, so the rows' data-g indices stay valid.
     others.forEach(function (o, k) { groups = groups.concat(coiGroups(o.members, k + 1)); });
 
     var common = (members.filter(function (r) { return r["Artnamn"]; })[0] || {})["Artnamn"] || "";
-    // Rows are grouped by BIN (from the BOLD check; "" = none found), the species name sits in each row.
-    var binSums = window.DNA_REF_SUMMARY || {};
-    function binOfRec(r) { return (binSums[r.__slug] || {}).bin || ""; }
-    var taxonCount = {};
-    members.forEach(function (r) { var t = binOfRec(r); taxonCount[t] = (taxonCount[t] || 0) + 1; });
-    function memberRow(r, withG) {
-      var g = gOf[r.__slug];
-      return '<li data-ref="' + members.indexOf(r) + '"' + (withG && g !== undefined ? ' data-g="' + g + '"' : "") + ">" +
-        '<span class="li-main">' +
-          '<span class="sn">' + esc(r["Samlings-nummer"] || r["ID"] || "—") + "</span>" +
-          '<span class="common">' + [r.__taxon ? "<i>" + esc(r.__taxon) + "</i>" : "",
-            esc([r["Provins"], r["Lokalnamn"]].filter(Boolean).join(" · "))].filter(Boolean).join(" · ") +
-            (g === undefined ? " · saknar COI" : "") + "</span>" +
-        "</span>" +
-        '<span class="li-meta">' + esc(r["Startdatum"] || "") + variantTreeLink(r, "träd →") + "</span>" +
-      "</li>";
-    }
-    // Individuals with identical COI (same variant group) within a taxon are
-    // collapsed into one row at the first member's position, like "Närmast lika".
-    var sections = [], secOf = {};
-    members.forEach(function (r) {
-      var t = binOfRec(r);
-      var sec = secOf[t];
-      if (!sec) { sec = secOf[t] = { t: t, items: [], byG: {} }; sections.push(sec); }
-      var g = gOf[r.__slug];
-      if (g === undefined) { sec.items.push([r]); return; }
-      if (!sec.byG[g]) sec.items.push(sec.byG[g] = []);
-      sec.byG[g].push(r);
-    });
-    sections.sort(function (a, b) { return a.t === b.t ? 0 : !a.t ? 1 : !b.t ? -1 : a.t < b.t ? -1 : 1; });
-    var rows = sections.map(function (sec) {
-      return '<h4 class="taxon-head">' + (sec.t ? refBinLink(sec.t) : "Ingen BIN") + " <span>" + taxonCount[sec.t] +
-          (taxonCount[sec.t] === 1 ? " individ" : " individer") + "</span></h4>" +
-        '<ul class="list species-rows">' + sec.items.map(function (ms) {
-          if (ms.length === 1) return memberRow(ms[0], true);
-          var g = gOf[ms[0].__slug], open = !!openGroups[g];
-          var provs = {}, locs = {};
-          ms.forEach(function (r) {
-            if (r["Provins"]) provs[r["Provins"]] = 1;
-            if (r["Lokalnamn"]) locs[r["Lokalnamn"]] = 1;
-          });
-          // Unique provinces / locality names, listed when few enough to read at a glance.
-          provs = Object.keys(provs); locs = Object.keys(locs);
-          var provTxt = provs.length <= MAX_GROUP_NAMES ? provs.join(" · ") : provs.length + " landskap";
-          var locTxt = locs.length <= MAX_GROUP_NAMES ? locs.join(", ") : locs.length + " lokaler";
-          var place = [provTxt, locTxt].filter(Boolean).join(" · ");
-          var taxa = {};
-          ms.forEach(function (r) { if (r.__taxon) taxa[r.__taxon] = 1; });
-          taxa = Object.keys(taxa).map(function (t) { return "<i>" + esc(t) + "</i>"; }).join(", ");
-          var placeHtml = [taxa, esc(place)].filter(Boolean).join(" · ");
-          return '<li class="sp-group" data-g="' + g + '">' +
-            '<div class="grouphead" data-ref="' + members.indexOf(ms[0]) + '">' +
-              '<span class="li-main">' +
-                '<span class="sn">' + ms.length + " individer · identisk COI</span>" +
-                '<span class="common">' + placeHtml + (placeHtml ? " · " : "") +
-                  '<a class="expand-link" href="#" data-exp="' + g + '">' + (open ? "dölj" : "visa alla") + "</a></span>" +
-              "</span>" +
-              '<span class="li-meta">' + variantTreeLink(ms[0], "träd →") + "</span>" +
-            "</div>" +
-            '<ul class="list species-rows nested"' + (open ? "" : " hidden") + ">" +
-              ms.map(function (r) { return memberRow(r, false); }).join("") + "</ul>" +
-          "</li>";
-        }).join("") + "</ul>";
-    }).join("");
+    function binOfRec(r) { return ((window.DNA_REF_SUMMARY || {})[r.__slug] || {}).bin || ""; }
 
     var plot = "";
     if (groups.length >= 1) { // also for a single variant, so the species always has a plot
@@ -1328,27 +1267,21 @@
         '<div class="chart-note">Varje punkt är en unik COI-variant; avståndet motsvarar ungefär antal ' +
         "skillnader (bp, N ignoreras) – hovra för exakta avstånd. Storleken visar antal individer med identisk COI." +
         (others.length ? " Skalan anpassas efter största avståndet i jämförelsen." : "") + "</div>" +
-        (others.length
-          ? '<div class="legend-sp">' + [sp].concat(others).map(function (s, k) {
-              return '<span class="sw-dot" style="background:' + SPECIES_COLORS[k] + '"></span><i>' + esc(s.name) + "</i>";
-            }).join("") + "</div>"
-          : "") +
+        '<div class="legend-sp" id="plot-legend">' + plotLegend(sp, others, grp) + "</div>" +
+        '<div class="ctl"><span class="lbl">Gruppera lika</span>' +
+          '<input type="range" id="plot-group" min="0" max="' + REF_GROUP_MAX + '" step="1" value="0">' +
+          '<span class="ctl-val" id="plot-group-val"></span></div>' +
         '<div class="plot-wrap"><div id="plot"></div><div class="tip" id="tip" hidden></div></div>' +
         (nNoCoi ? '<div class="chart-note">' + nNoCoi + " individ(er) saknar COI och visas inte.</div>" : "") +
-        (groups.length >= 3 // with two variants the midpoint-rooted tree is just two equal branches
+        (groups.length >= 2 // with two variants the tree is two equal branches plus the difference between them
           ? '<div class="seq-header"><h3>Släktträd</h3></div>' +
-            '<div class="chart-note">Neighbour joining på samma unika COI-varianter, rotat i mittpunkten. ' +
+            '<div class="chart-note">Neighbour joining på samma punkter som ovan (samma gruppering och färger), rotat i mittpunkten. ' +
             "Grenlängd = skillnad i % (N ignoreras); (+n) = fler individer i samma löv.</div>" +
-            '<div class="sort-bar"><span class="lbl">Löv visar:</span>' +
-              '<a class="sort-btn" href="#" data-tl="id">Individ-id</a><a class="sort-btn" href="#" data-tl="art">Alternativ art</a></div>' +
-            '<div class="tree" id="tree"></div>' +
-            '<div class="ctl"><span class="lbl">Gruppera lika</span>' +
-              '<input type="range" id="tree-group" min="0" max="' + REF_GROUP_MAX + '" step="1" value="0">' +
-              '<span class="ctl-val" id="tree-group-val"></span></div>'
+            '<div class="tree" id="tree"></div>'
           : "") +
         // The page's own (blue) species, listed just above the plotted others' lines.
         (others.length
-          ? '<div class="chart-note"><span class="sw-dot" style="background:' + SPECIES_COLORS[0] + '"></span>' +
+          ? '<div class="chart-note">' + (grp.order.length > 1 ? "" : '<span class="sw-dot" style="background:' + SPECIES_COLORS[0] + '"></span>') +
             "<i>" + esc(sp.name) + "</i></div>"
           : "");
     }
@@ -1357,7 +1290,7 @@
     var near = sp.members.some(function (r) { return r["COI"]; })
       ? '<div class="seq-header"><h3>Närmaste arter</h3>' + treeLink(sp) + "</div>" +
         others.map(function (o, k) {
-          return '<div class="chart-note"><span class="sw-dot" style="background:' + SPECIES_COLORS[k + 1] + '"></span>' +
+          return '<div class="chart-note">' + spDot(k + 1, grp.order.length > 1) +
             "<i>" + esc(o.name) + "</i> · " +
             '<a href="#/s/' + encodeURIComponent(o.slug) + '">öppna artsida →</a> · ' +
             '<a href="' + speciesHash(sp, others.filter(function (x) { return x !== o; })) + '">ta bort</a></div>';
@@ -1375,32 +1308,13 @@
           (hasSpeciesRef(sp) ? ' · <a class="species-link" href="' + speciesRefHash(sp) + '">Visa referensdata →</a>' : "") + "</div>" +
         individualsTable(members, binOfRec, grp) +
         '<div class="detail-grid">' +
-          '<div class="detail-main">' + (nMain ? hist : "") + rows + speciesRefHtml(sp) + "</div>" +
+          '<div class="detail-main">' + (nMain ? hist : "") + speciesRefHtml(sp) + "</div>" +
           (plot || near ? '<aside class="detail-side">' + plot + near + "</aside>" : "") +
         "</div>" +
       "</div>";
 
     document.getElementById("back").addEventListener("click", goList);
     var main = view.querySelector(".detail-main");
-    var items = Array.prototype.slice.call(main.querySelectorAll("[data-g]"));
-    Array.prototype.forEach.call(main.querySelectorAll("[data-ref]"), function (el) {
-      el.addEventListener("click", function (e) {
-        if (e.target.closest(".tree-link")) { e.stopPropagation(); return; } // follows its own href
-        goDetail(members[+el.getAttribute("data-ref")]);
-      });
-    });
-    Array.prototype.forEach.call(main.querySelectorAll("[data-exp]"), function (link) {
-      link.addEventListener("click", function (e) {
-        e.preventDefault();
-        e.stopPropagation();
-        var g = link.getAttribute("data-exp");
-        var ul = link.closest("li.sp-group").querySelector("ul.nested");
-        openGroups[g] = ul.hasAttribute("hidden");
-        if (openGroups[g]) ul.removeAttribute("hidden"); else ul.setAttribute("hidden", "");
-        link.textContent = openGroups[g] ? "dölj" : "visa alla";
-      });
-    });
-
     Array.prototype.forEach.call(main.querySelectorAll("[data-rexp]"), function (link) {
       link.addEventListener("click", function (e) {
         e.preventDefault();
@@ -1413,9 +1327,23 @@
 
     if (groups.length >= 1) {
       var allNames = [sp].concat(others).map(function (s) { return s.name; });
-      var hl = drawScatter(groups, items, allNames);
-      if (groups.length >= 3) drawTree(groups, allNames, hl);
-      drawHist(groups.slice(0, nMain), hl, grp);
+      var ctx = plotCtx(groups, allNames, grp);
+      var histDraw = nMain ? drawHist(groups.slice(0, nMain), setHl, grp) : null;
+      var sliders = ["hist", "plot"].map(function (p) {
+        return { input: document.getElementById(p + "-group"), val: document.getElementById(p + "-group-val") };
+      }).filter(function (x) { return x.input; });
+      var drawAll = function () {
+        sliders.forEach(function (x) {
+          x.input.value = plotGroupBp;
+          x.val.textContent = plotGroupBp ? "≤ " + plotGroupBp + " bp" : "Av";
+        });
+        var cl = ctx.cluster(plotGroupBp);
+        drawScatter(ctx, cl);
+        if (groups.length >= 2) drawTree(ctx, cl);
+        if (histDraw) histDraw(plotGroupBp);
+      };
+      sliders.forEach(function (x) { x.input.addEventListener("input", function () { plotGroupBp = +this.value; drawAll(); }); });
+      drawAll();
     }
     if (near) setupNearest(sp, others);
     if (!samePage) window.scrollTo(0, 0);
@@ -1566,9 +1494,35 @@
   // highlights the matching point in the scatter plot via `hl(k, on)`.
   // Leaves can be labeled with the collection number or the "Alternativ art", and variants of the same
   // species within ≤ t bp of each other (chained) can be merged into one leaf.
-  var treeLabelMode = "id", treeGroupBp = 0;
-  function drawTree(groups, names, hl) {
-    var n = groups.length, M = [], P = [], i, j; // M = differences (bp, for grouping), P = difference (%, for the tree)
+  var plotGroupBp = 1; // "Gruppera lika" (bp), shared by the histogram, its list, the scatter plot and the tree
+  function spDot(si, ring) { // species colour; hollow when the filled colours mean BIN / alternativ art
+    var c = SPECIES_COLORS[si];
+    return '<span class="sw-dot" style="' + (ring ? "background:" + c + "33;box-shadow:inset 0 0 0 2px " + c : "background:" + c) + '"></span>';
+  }
+  function plotLegend(sp, others, grp) {
+    var multi = grp.order.length > 1;
+    if (!others.length && !multi) return "";
+    var main = multi
+      ? grp.order.map(function (k) { return '<span class="lg"><span class="sw-dot" style="background:' + grp.color(k) + '"></span>' + grp.label(k) + "</span>"; }).join("")
+      : '<span class="lg">' + spDot(0, false) + "<i>" + esc(sp.name) + "</i></span>";
+    return main + others.map(function (o, k) {
+      return '<span class="lg">' + spDot(k + 1, multi) + "<i>" + esc(o.name) + "</i></span>";
+    }).join("");
+  }
+  // Highlight variant group k (index into the species' groups) in every chart that shows it.
+  function setHl(k, on) {
+    var sel = '[data-ks~="' + k + '"]';
+    Array.prototype.forEach.call(document.querySelectorAll("#plot circle.pt" + sel + ", #tree g.leaf" + sel + ", #hist g.hbar" + sel), function (e) {
+      e.classList.toggle("hl", on);
+      var li = e.getAttribute("data-i") !== null && document.querySelector('#hist-list li[data-b="' + e.getAttribute("data-i") + '"]');
+      if (li) li.classList.toggle("hl", on);
+    });
+  }
+
+  // What the scatter plot and the tree share: pairwise differences between the identical-COI groups, the
+  // "Gruppera lika" clustering (single linkage within a species), and colours / labels of the clusters.
+  function plotCtx(groups, names, grp) {
+    var n = groups.length, M = [], P = [], i, j;
     for (i = 0; i < n; i++) {
       M[i] = []; P[i] = [];
       for (j = 0; j < n; j++) {
@@ -1576,123 +1530,123 @@
         M[i][j] = id.diffs; P[i][j] = 100 - id.pct;
       }
     }
-    var el = document.getElementById("tree");
-    var modeBtns = view.querySelectorAll("[data-tl]");
-    var slider = document.getElementById("tree-group"), sliderVal = document.getElementById("tree-group-val");
-
-    // Single-linkage clusters of variants of the same species: ≤ t differences from the next one in a chain.
-    function cluster(t) {
-      var par = [];
-      for (i = 0; i < n; i++) par[i] = i;
-      function find(x) { while (par[x] !== x) x = par[x] = par[par[x]]; return x; }
-      if (t > 0) for (i = 0; i < n; i++) for (j = i + 1; j < n; j++) {
-        if (groups[i].s === groups[j].s && M[i][j] <= t) par[find(i)] = find(j);
-      }
-      var byRoot = {}, out = [];
-      for (i = 0; i < n; i++) {
-        var r = find(i);
-        if (!byRoot[r]) { byRoot[r] = { ks: [], members: [], s: groups[i].s }; out.push(byRoot[r]); }
-        byRoot[r].ks.push(i);
-        byRoot[r].members = byRoot[r].members.concat(groups[i].members);
-      }
-      return out;
+    var byGrp = grp.order.length > 1, withOthers = names.length > 1;
+    function keyOf(c) { // commonest BIN / alternativ art among a cluster's individuals
+      var cnt = {}, best = null;
+      c.members.forEach(function (r) { var k = grp.keyOf(r); cnt[k] = (cnt[k] || 0) + 1; if (best === null || cnt[k] > cnt[best]) best = k; });
+      return best;
     }
-
-    function draw() {
-      var cl = cluster(treeGroupBp), m = cl.length;
-      Array.prototype.forEach.call(modeBtns, function (b) {
-        b.classList.toggle("on", b.getAttribute("data-tl") === treeLabelMode);
-      });
-      slider.value = treeGroupBp;
-      sliderVal.textContent = treeGroupBp ? "≤ " + treeGroupBp + " bp" : "Av";
-      if (m < 2) {
-        el.innerHTML = '<p class="empty">Alla varianter är grupperade till ett löv – minska gruppera-värdet för att se trädet.</p>';
-        return;
-      }
-      var D = [], bpMin = [];
-      for (i = 0; i < m; i++) {
-        D[i] = []; bpMin[i] = [];
-        for (j = 0; j < m; j++) {
-          var best = Infinity, bestBp = 0;
-          if (i === j) best = 0;
-          else cl[i].ks.forEach(function (a) { cl[j].ks.forEach(function (b) {
-            if (P[a][b] < best) { best = P[a][b]; bestBp = M[a][b]; }
-          }); });
-          D[i][j] = best; bpMin[i][j] = bestBp;
+    return {
+      groups: groups, names: names, grp: grp, M: M, P: P,
+      cluster: function (t) {
+        var par = [];
+        for (i = 0; i < n; i++) par[i] = i;
+        function find(x) { while (par[x] !== x) x = par[x] = par[par[x]]; return x; }
+        if (t > 0) for (i = 0; i < n; i++) for (j = i + 1; j < n; j++) {
+          if (groups[i].s === groups[j].s && M[i][j] <= t) par[find(i)] = find(j);
         }
-      }
-      // With two leaves there is nothing to join: draw them as two branches of half the difference each.
-      var root = m === 2
-        ? { id: -1, len: 0, children: [{ id: 0, len: D[0][1] / 2, children: [] }, { id: 1, len: D[0][1] / 2, children: [] }] }
-        : rootTree(neighborJoin(D), m);
-
-      function labelOf(c) {
+        var byRoot = {}, out = [];
+        for (i = 0; i < n; i++) {
+          var r = find(i);
+          if (!byRoot[r]) { byRoot[r] = { ks: [], members: [], s: groups[i].s }; out.push(byRoot[r]); }
+          byRoot[r].ks.push(i);
+          byRoot[r].members = byRoot[r].members.concat(groups[i].members);
+        }
+        return out;
+      },
+      // Closest pair of groups between two clusters: bp, % identity, and which group of b it is.
+      dist: function (a, b) {
+        var best = null;
+        a.ks.forEach(function (x) { b.ks.forEach(function (y) {
+          if (!best || P[x][y] < best.pd) best = { pd: P[x][y], bp: M[x][y], y: y };
+        }); });
+        return best;
+      },
+      style: function (c) {
+        if (c.s === 0 && byGrp) return "fill:" + grp.color(keyOf(c));
+        var col = SPECIES_COLORS[c.s];
+        return byGrp ? "fill:" + col + ";fill-opacity:.2;stroke:" + col + ";stroke-width:2.5" : "fill:" + col;
+      },
+      label: function (c) {
         var cnt = c.members.length, text;
-        if (treeLabelMode === "art") {
-          var tally = {};
-          c.members.forEach(function (r) { var a = artOf(r); tally[a] = (tally[a] || 0) + 1; });
-          text = Object.keys(tally).sort(function (x, y) { return tally[y] - tally[x] || (x < y ? -1 : 1); }).join(" / ");
-        } else {
-          var first = c.members[0];
-          text = first["Samlings-nummer"] || first["ID"] || "—";
+        if (c.s > 0) text = names[c.s];
+        else {
+          var k = keyOf(c); // one BIN / alternativ art only: it tells nothing, so the species name is the label
+          text = byGrp && k ? grp.text(k) : names[0];
         }
         return text + (cnt > 1 ? " (+" + (cnt - 1) + ")" : "");
       }
-      var labels = cl.map(labelOf);
-      var ROW = 18, TOP = 10, W = 520, LEFT = 10;
-      var LABEL = Math.min(300, Math.max(118, Math.max.apply(null, labels.map(function (l) { return l.length; })) * 6.4));
-      var row = 0, maxDepth = 0;
-      (function layout(nd, depth) {
-        nd.x = depth; if (depth > maxDepth) maxDepth = depth;
-        if (!nd.children.length) { nd.y = row++; return; }
-        nd.children.forEach(function (c) { layout(c, depth + c.len); });
-        nd.y = (nd.children[0].y + nd.children[nd.children.length - 1].y) / 2;
-      })(root, 0);
-      var H = TOP * 2 + row * ROW + 24;
-      var sc = (W - LEFT - LABEL - 8) / Math.max(maxDepth, 1);
-      function X(v) { return (LEFT + v * sc).toFixed(1); }
-      function Y(v) { return (TOP + v * ROW + ROW / 2).toFixed(1); }
+    };
+  }
 
-      var lines = "", leaves = "";
-      (function drawNode(nd, parentX) {
-        if (parentX !== null) lines += '<line class="br" x1="' + X(parentX) + '" x2="' + X(nd.x) + '" y1="' + Y(nd.y) + '" y2="' + Y(nd.y) + '"/>';
-        if (nd.children.length) {
-          lines += '<line class="br" x1="' + X(nd.x) + '" x2="' + X(nd.x) + '" y1="' + Y(nd.children[0].y) + '" y2="' + Y(nd.children[nd.children.length - 1].y) + '"/>';
-          nd.children.forEach(function (c) { drawNode(c, nd.x); });
-        } else {
-          var c = cl[nd.id];
-          var tip = (names.length > 1 ? names[c.s] + ": " : "") + c.members.map(function (r) { return r["Samlings-nummer"] || r["ID"]; }).join(", ");
-          leaves += '<g class="leaf" data-k="' + nd.id + '"><title>' + esc(tip) + "</title>" +
-            '<circle cx="' + X(nd.x) + '" cy="' + Y(nd.y) + '" r="4.5" style="fill:' + SPECIES_COLORS[c.s] + '"/>' +
-            '<text x="' + (+X(nd.x) + 9) + '" y="' + Y(nd.y) + '" dy="0.35em">' + esc(labels[nd.id]) + "</text></g>";
-        }
-      })(root, null);
-
-      // Scale bar for branch lengths (bp).
-      var nice = 0.1;
-      [0.1, 0.2, 0.5, 1, 2, 5, 10, 20].forEach(function (c) { if (c * sc <= W * 0.25) nice = c; });
-      var by = H - 12;
-      var bar = '<line class="sbar" x1="' + LEFT + '" x2="' + (LEFT + nice * sc).toFixed(1) + '" y1="' + by + '" y2="' + by + '"/>' +
-        '<text class="sbar-t" x="' + (LEFT + nice * sc + 6).toFixed(1) + '" y="' + by + '" dy="0.35em">' + String(nice).replace(".", ",") + " %</text>";
-      var pair = m === 2
-        ? '<div class="chart-note">Skillnad mellan de två grupperna: <strong>' + fmtPct(D[0][1]) + "</strong> (" + diffLabel(bpMin[0][1]) + ").</div>"
-        : "";
-
-      el.innerHTML = '<svg viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="Neighbour joining-träd över ' +
-        m + ' COI-varianter och grupper">' + lines + leaves + bar + "</svg>" + pair;
-      Array.prototype.forEach.call(el.querySelectorAll("g.leaf"), function (g) {
-        var c = cl[+g.getAttribute("data-k")];
-        g.addEventListener("mouseenter", function () { c.ks.forEach(function (k) { hl(k, true); }); });
-        g.addEventListener("mouseleave", function () { c.ks.forEach(function (k) { hl(k, false); }); });
-        g.addEventListener("click", function () { goDetail(c.members[0]); });
-      });
+  function drawTree(ctx, cl) {
+    var names = ctx.names, m = cl.length, i, j;
+    var el = document.getElementById("tree");
+    if (m < 2) {
+      el.innerHTML = '<p class="empty">Alla varianter är grupperade till ett löv – minska gruppera-värdet för att se trädet.</p>';
+      return;
     }
+    var D = [], bpMin = [];
+    for (i = 0; i < m; i++) {
+      D[i] = []; bpMin[i] = [];
+      for (j = 0; j < m; j++) {
+        var d = i === j ? { pd: 0, bp: 0 } : ctx.dist(cl[i], cl[j]);
+        D[i][j] = d.pd; bpMin[i][j] = d.bp;
+      }
+    }
+    // With two leaves there is nothing to join: draw them as two branches of half the difference each.
+    var root = m === 2
+      ? { id: -1, len: 0, children: [{ id: 0, len: D[0][1] / 2, children: [] }, { id: 1, len: D[0][1] / 2, children: [] }] }
+      : rootTree(neighborJoin(D), m);
 
-    Array.prototype.forEach.call(modeBtns, function (b) {
-      b.addEventListener("click", function (e) { e.preventDefault(); treeLabelMode = b.getAttribute("data-tl"); draw(); });
+    var labels = cl.map(ctx.label);
+    var ROW = 18, TOP = 10, W = 520, LEFT = 10;
+    var LABEL = Math.min(300, Math.max(118, Math.max.apply(null, labels.map(function (l) { return l.length; })) * 6.4));
+    var row = 0, maxDepth = 0;
+    (function layout(nd, depth) {
+      nd.x = depth; if (depth > maxDepth) maxDepth = depth;
+      if (!nd.children.length) { nd.y = row++; return; }
+      nd.children.forEach(function (c) { layout(c, depth + c.len); });
+      nd.y = (nd.children[0].y + nd.children[nd.children.length - 1].y) / 2;
+    })(root, 0);
+    var H = TOP * 2 + row * ROW + 24;
+    var sc = (W - LEFT - LABEL - 8) / Math.max(maxDepth, 1);
+    function X(v) { return (LEFT + v * sc).toFixed(1); }
+    function Y(v) { return (TOP + v * ROW + ROW / 2).toFixed(1); }
+
+    var lines = "", leaves = "";
+    (function drawNode(nd, parentX) {
+      if (parentX !== null) lines += '<line class="br" x1="' + X(parentX) + '" x2="' + X(nd.x) + '" y1="' + Y(nd.y) + '" y2="' + Y(nd.y) + '"/>';
+      if (nd.children.length) {
+        lines += '<line class="br" x1="' + X(nd.x) + '" x2="' + X(nd.x) + '" y1="' + Y(nd.children[0].y) + '" y2="' + Y(nd.children[nd.children.length - 1].y) + '"/>';
+        nd.children.forEach(function (c) { drawNode(c, nd.x); });
+      } else {
+        var c = cl[nd.id];
+        var tip = (names.length > 1 ? names[c.s] + ": " : "") + c.members.map(function (r) { return r["Samlings-nummer"] || r["ID"]; }).join(", ");
+        leaves += '<g class="leaf" data-k="' + nd.id + '" data-ks=" ' + c.ks.join(" ") + ' "><title>' + esc(tip) + "</title>" +
+          '<circle cx="' + X(nd.x) + '" cy="' + Y(nd.y) + '" r="4.5" style="' + ctx.style(c) + '"/>' +
+          '<text x="' + (+X(nd.x) + 9) + '" y="' + Y(nd.y) + '" dy="0.35em">' + esc(labels[nd.id]) + "</text></g>";
+      }
+    })(root, null);
+
+    // Scale bar for branch lengths (%).
+    var nice = 0.1;
+    [0.1, 0.2, 0.5, 1, 2, 5, 10, 20].forEach(function (c) { if (c * sc <= W * 0.25) nice = c; });
+    var by = H - 12;
+    var bar = '<line class="sbar" x1="' + LEFT + '" x2="' + (LEFT + nice * sc).toFixed(1) + '" y1="' + by + '" y2="' + by + '"/>' +
+      '<text class="sbar-t" x="' + (LEFT + nice * sc + 6).toFixed(1) + '" y="' + by + '" dy="0.35em">' + String(nice).replace(".", ",") + " %</text>";
+    var pair = m === 2
+      ? '<div class="chart-note">Skillnad mellan de två grupperna: <strong>' + fmtPct(D[0][1]) + "</strong> (" + diffLabel(bpMin[0][1]) + ").</div>"
+      : "";
+
+    el.innerHTML = '<svg viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="Neighbour joining-träd över ' +
+      m + ' COI-varianter och grupper">' + lines + leaves + bar + "</svg>" + pair;
+    Array.prototype.forEach.call(el.querySelectorAll("g.leaf"), function (g) {
+      var c = cl[+g.getAttribute("data-k")];
+      g.addEventListener("mouseenter", function () { c.ks.forEach(function (k) { setHl(k, true); }); });
+      g.addEventListener("mouseleave", function () { c.ks.forEach(function (k) { setHl(k, false); }); });
+      g.addEventListener("click", function () { goDetail(c.members[0]); });
     });
-    slider.addEventListener("input", function () { treeGroupBp = +this.value; draw(); });
-    draw();
   }
 
   // Tooltip for a chart mark. Mouse: hover shows `tip` beside the pointer, click
@@ -1750,16 +1704,8 @@
         return { members: ms, ks: ks };
       });
     }
-    var gbpStart = 1, ctl = document.getElementById("hist-group");
-    drawHistBars(merged(gbpStart), hl, grp);
-    if (ctl) {
-      ctl.value = gbpStart;
-      document.getElementById("hist-group-val").textContent = "≤ " + gbpStart + " bp";
-      ctl.addEventListener("input", function () {
-        document.getElementById("hist-group-val").textContent = this.value > 0 ? "≤ " + this.value + " bp" : "Av";
-        drawHistBars(merged(+this.value), hl, grp);
-      });
-    }
+    // Returns the redraw for a "Gruppera lika" value; the slider itself is shared with the scatter plot and tree.
+    return function (gbp) { drawHistBars(merged(gbp), hl, grp); };
   }
   function drawHistBars(groups, hl, grp) {
     var N = groups.length, i, topG = 0;
@@ -1846,11 +1792,69 @@
     if (lg) lg.innerHTML = multi ? grp.order.map(function (k) {
       return '<span class="lg"><span class="sw-dot" style="background:' + grp.color(k) + '"></span>' + grp.label(k) + "</span>";
     }).join("") : "";
+    var listEl = document.getElementById("hist-list"), lis = [];
+    if (listEl) {
+      var cmpN = function (x, y) { return x.localeCompare(y, "sv", { numeric: true }); };
+      var num = function (r) { return r["Samlings-nummer"] || r["ID"] || ""; };
+      var row = function (r, idx) {
+        return '<li data-m="' + idx + '"><span class="li-main"><span class="sn">' + (multi ? '<span class="sw-dot" style="background:' + grp.color(grp.keyOf(r)) + '"></span>' : "") + esc(num(r) || "—") + "</span>" +
+          '<span class="common">' + [r.__taxon ? "<i>" + esc(r.__taxon) + "</i>" : "",
+            esc([r["Provins"], r["Lokalnamn"]].filter(Boolean).join(" · "))].filter(Boolean).join(" · ") + "</span></span>" +
+          '<span class="li-meta">' + esc(r["Startdatum"] || "") + variantTreeLink(r, "träd →") + "</span></li>";
+      };
+      listEl.innerHTML = '<ul class="list species-rows">' + bars0.map(function (bk, idx) {
+        var ms = bk.ms.slice().sort(function (x, y) { return cmpN(num(x), num(y)); });
+        bk.sorted = ms;
+        var where = idx ? bk.d + " bp (" + fmt(bk.p) + ") från vanligaste" : "vanligaste varianten";
+        if (ms.length === 1) return row(ms[0], idx).replace("<li ", '<li data-b="' + idx + '" ');
+        var provs = {}, locs = {};
+        ms.forEach(function (r) { if (r["Provins"]) provs[r["Provins"]] = 1; if (r["Lokalnamn"]) locs[r["Lokalnamn"]] = 1; });
+        provs = Object.keys(provs); locs = Object.keys(locs);
+        var place = [provs.length <= MAX_GROUP_NAMES ? provs.join(" · ") : provs.length + " landskap",
+          locs.length <= MAX_GROUP_NAMES ? locs.join(", ") : locs.length + " lokaler"].filter(Boolean).join(" · ");
+        var dots = multi ? grp.order.filter(function (k) { return bk.by[k]; }).map(function (k) {
+          return '<span class="sw-dot" style="background:' + grp.color(k) + '"></span>' + bk.by[k];
+        }).join(" ") + " · " : "";
+        return '<li class="sp-group" data-b="' + idx + '"><div class="grouphead">' +
+          '<span class="li-main"><span class="sn">' + ms.length + " individer · " + where + "</span>" +
+          '<span class="common">' + dots + esc(place) + (place ? " · " : "") +
+            '<a class="expand-link" href="#" data-hx="' + idx + '">visa alla</a></span></span></div>' +
+          '<ul class="list species-rows nested" hidden>' + ms.map(function (r, j) { return row(r, idx + "." + j); }).join("") + "</ul></li>";
+      }).join("") + "</ul>";
+      Array.prototype.forEach.call(listEl.querySelectorAll("li[data-m]"), function (li) {
+        var p = li.getAttribute("data-m").split(".");
+        li.addEventListener("click", function (e) {
+          if (e.target.closest(".tree-link")) { e.stopPropagation(); return; }
+          e.stopPropagation();
+          goDetail(p.length > 1 ? bars0[+p[0]].sorted[+p[1]] : bars0[+p[0]].sorted[0]);
+        });
+      });
+      Array.prototype.forEach.call(listEl.querySelectorAll("a[data-hx]"), function (a) {
+        a.addEventListener("click", function (e) {
+          e.preventDefault(); e.stopPropagation();
+          var ul = a.closest("li.sp-group").querySelector("ul.nested"), show = ul.hasAttribute("hidden");
+          if (show) ul.removeAttribute("hidden"); else ul.setAttribute("hidden", "");
+          a.textContent = show ? "dölj" : "visa alla";
+        });
+      });
+      lis = Array.prototype.slice.call(listEl.querySelectorAll("li[data-b]"));
+    }
+    function setBar(idx, on) {
+      if (lis[idx]) lis[idx].classList.toggle("hl", on);
+      var gEl = el.querySelector('g.hbar[data-i="' + idx + '"]');
+      if (gEl) gEl.classList.toggle("hl", on);
+      bars0[idx].ks.forEach(function (k) { hl(k, on); });
+    }
+    lis.forEach(function (li) {
+      var idx = +li.getAttribute("data-b");
+      li.addEventListener("mouseenter", function () { setBar(idx, true); });
+      li.addEventListener("mouseleave", function () { setBar(idx, false); });
+    });
     var tip = document.getElementById("hist-tip"), wrap = el.parentNode;
     Array.prototype.forEach.call(el.querySelectorAll("g.hbar"), function (g) {
       var idx = +g.getAttribute("data-i"), bk = bars0[idx], ms = bk.ms;
       chartTip(g, wrap, tip, function (touch) {
-        g.classList.add("hl"); bk.ks.forEach(function (k) { hl(k, true); });
+        g.classList.add("hl"); if (lis[idx]) lis[idx].classList.add("hl"); bk.ks.forEach(function (k) { hl(k, true); });
         tip.innerHTML = "<strong>" + ms.length + (ms.length === 1 ? " individ" : " individer") + "</strong>" +
           ms.slice(0, 8).map(function (r) {
             return "<div>" + esc([r["Samlings-nummer"] || r["ID"], r["Provins"]].filter(Boolean).join(" · ")) + "</div>";
@@ -1860,18 +1864,18 @@
             return '<span class="sw-dot" style="background:' + grp.color(k) + '"></span>' + esc(grp.text(k)) + " " + bk.by[k];
           }).join(" · ") + "</div>" : "") +
           (bk.ks.length > 1 ? "<div>" + bk.ks.length + " olika varianter</div>" : "") + touchHint(touch);
-      }, function () { g.classList.remove("hl"); bk.ks.forEach(function (k) { hl(k, false); }); }, function () { goDetail(ms[0]); });
+      }, function () { g.classList.remove("hl"); if (lis[idx]) lis[idx].classList.remove("hl"); bk.ks.forEach(function (k) { hl(k, false); }); }, function () { goDetail(ms[0]); });
     });
   }
 
-  // `names` = [main species, ...compared species]; group.s says which a point is.
-  function drawScatter(groups, items, names) {
-    var n = groups.length, D = [], ID = [], i, j;
+  // One point per cluster `cl` (see plotCtx); ctx.names = [main species, ...compared species], cluster.s says which.
+  function drawScatter(ctx, cl) {
+    var names = ctx.names, n = cl.length, D = [], DD = [], i, j;
     for (i = 0; i < n; i++) {
-      D[i] = []; ID[i] = [];
+      D[i] = []; DD[i] = [];
       for (j = 0; j < n; j++) {
-        ID[i][j] = i === j ? null : coiIdentity(groups[i].members[0]["COI"], groups[j].members[0]["COI"]);
-        D[i][j] = i === j ? 0 : ID[i][j].diffs;
+        DD[i][j] = i === j ? null : ctx.dist(cl[i], cl[j]);
+        D[i][j] = i === j ? 0 : DD[i][j].bp;
       }
     }
     var pts = smacof(D, mds2(D));
@@ -1895,13 +1899,13 @@
     var nice = 1;
     [1, 2, 5, 10, 20, 50, 100].forEach(function (c) { if (c * scale <= W * 0.3) nice = c; });
 
-    var order = groups.map(function (_, k) { return k; }).sort(function (a, b) {
-      return groups[b].members.length - groups[a].members.length; // big first, small on top
+    var order = cl.map(function (_, k) { return k; }).sort(function (a, b) {
+      return cl[b].members.length - cl[a].members.length; // big first, small on top
     });
     var marks = order.map(function (k) {
-      var c = groups[k].members.length, r = 5 + 2.2 * Math.sqrt(c - 1);
+      var c = cl[k].members.length, r = 5 + 2.2 * Math.sqrt(c - 1);
       var cx = (pts[k][0] * scale + ox).toFixed(1), cy = (pts[k][1] * scale + oy).toFixed(1);
-      return '<circle class="pt" style="fill:' + SPECIES_COLORS[groups[k].s] + '" data-k="' + k + '" cx="' + cx + '" cy="' + cy + '" r="' + r.toFixed(1) + '"/>' +
+      return '<circle class="pt" style="' + ctx.style(cl[k]) + '" data-k="' + k + '" data-ks=" ' + cl[k].ks.join(" ") + ' " cx="' + cx + '" cy="' + cy + '" r="' + r.toFixed(1) + '"/>' +
         (c > 1 ? '<text class="pt-n" x="' + cx + '" y="' + cy + '" dy="0.35em">' + c + "</text>" : "");
     }).join("");
     var barLen = Math.min(nice * scale, W - 2 * P - 40);
@@ -1912,50 +1916,36 @@
 
     var plotEl = document.getElementById("plot");
     plotEl.innerHTML = '<svg viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="Scatter-plott av COI-skillnader mellan ' +
-      n + ' unika varianter">' + marks + bar + "</svg>";
+      n + ' varianter">' + marks + bar + "</svg>";
 
     var tip = document.getElementById("tip"), wrap = plotEl.parentNode;
-    function rowsOf(k) { return items.filter(function (li) { return li.getAttribute("data-g") === String(k); }); }
-    function setHl(k, on) {
-      rowsOf(k).forEach(function (li) { li.classList.toggle("hl", on); });
-      var c = plotEl.querySelector('circle[data-k="' + k + '"]');
-      if (c) c.classList.toggle("hl", on);
-      var hb = document.querySelector('#hist g.hbar[data-ks~="' + k + '"]');
-      if (hb) hb.classList.toggle("hl", on);
-    }
     Array.prototype.forEach.call(plotEl.querySelectorAll("circle.pt"), function (c) {
-      var k = +c.getAttribute("data-k"), ms = groups[k].members;
+      var k = +c.getAttribute("data-k"), ms = cl[k].members;
       function label(r) { return esc([r["Samlings-nummer"], r["Provins"]].filter(Boolean).join(" · ")); }
+      function hlAll(on) { cl[k].ks.forEach(function (g) { setHl(g, on); }); }
       // True distance to the nearest other variant of each plotted species
       // (the picture can only approximate these).
       var near = names.map(function () { return null; });
       for (var j2 = 0; j2 < n; j2++) {
         if (j2 === k) continue;
-        var s2 = groups[j2].s;
-        if (!near[s2] || ID[k][j2].diffs < near[s2].id.diffs) near[s2] = { j: j2, id: ID[k][j2] };
+        var s2 = cl[j2].s;
+        if (!near[s2] || DD[k][j2].bp < near[s2].bp) near[s2] = DD[k][j2];
       }
       var nearHtml = near.map(function (x, s2) {
         if (!x) return "";
-        var r = groups[x.j].members[0];
+        var r = ctx.groups[x.y].members[0];
         return "<div>Närmast" + (names.length > 1 ? " <i>" + esc(names[s2]) + "</i>" : "") + ": " +
-          esc(r["Samlings-nummer"] || r["ID"] || "—") + " · " + x.id.diffs + " bp · " + x.id.pct.toFixed(1) + " %</div>";
+          esc(r["Samlings-nummer"] || r["ID"] || "—") + " · " + x.bp + " bp · " + (100 - x.pd).toFixed(1) + " %</div>";
       }).join("");
       chartTip(c, wrap, tip, function (touch) {
-        setHl(k, true);
-        tip.innerHTML = (names.length > 1 ? "<div><i>" + esc(names[groups[k].s]) + "</i></div>" : "") +
+        hlAll(true);
+        tip.innerHTML = (names.length > 1 ? "<div><i>" + esc(names[cl[k].s]) + "</i></div>" : "") +
           "<strong>" + ms.length + (ms.length === 1 ? " individ" : " individer") + "</strong>" +
           ms.slice(0, 8).map(function (r) { return "<div>" + label(r) + "</div>"; }).join("") +
           (ms.length > 8 ? "<div>+" + (ms.length - 8) + " till</div>" : "") +
           (nearHtml ? '<div class="tip-near">' + nearHtml + "</div>" : "") + touchHint(touch);
-      }, function () { setHl(k, false); }, function () { goDetail(ms[0]); });
+      }, function () { hlAll(false); }, function () { goDetail(ms[0]); });
     });
-    items.forEach(function (li) {
-      var k = li.getAttribute("data-g");
-      if (k === null) return;
-      li.addEventListener("mouseenter", function () { setHl(+k, true); });
-      li.addEventListener("mouseleave", function () { setHl(+k, false); });
-    });
-    return setHl;
   }
 
   // --- Species tree page (#/t/<art>) ---
