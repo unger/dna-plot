@@ -1,6 +1,7 @@
-"""Set Kön/Stadie for specific IDs in 'Dna svar.ods' + json/data.js. Usage: python -I scripts/set_kon_stadie.py ID=kön,stadie ... (e.g. 425_C5=hona,imago 427_A6=,larv)"""
+"""Set Kön/Stadie for specific IDs in 'Dna svar.ods' + json/data.js. Usage: python -I scripts/set_kon_stadie.py ID=kön,stadie ... | @file (IDs must be unique in the sheet) (e.g. 425_C5=hona,imago 427_A6=,larv)"""
 import re, sys, zipfile, shutil, json, html
-upd = {a.split('=')[0]: a.split('=')[1].split(',') for a in sys.argv[1:]}
+args = [l.strip() for a in sys.argv[1:] for l in (open(a[1:], encoding='utf-8') if a.startswith('@') else [a]) if l.strip()]  # '@file' = one ID=kön,stadie per line
+upd = {a.split('=')[0]: a.split('=')[1].split(',') for a in args}
 p = 'doc/Dna svar.ods'; z = zipfile.ZipFile(p); s = z.read('content.xml').decode('utf-8')
 CELL = re.compile(r'<table:table-cell\b[^>]*?/>|<table:table-cell\b[^>]*?>.*?</table:table-cell>', re.S)
 ROW = re.compile(r'<table:table-row\b[^>]*>.*?</table:table-row>', re.S)
@@ -28,7 +29,7 @@ with zipfile.ZipFile(p + '.new', 'w') as zo:
 z.close(); shutil.move(p + '.new', p)
 d = json.load(open('doc/Dna svar.json', encoding='utf-8'))
 for r in d:
-    if r['ID'] in upd and r['Projekt'] == '2026_2': r['Kön'] = upd[r['ID']][0] or None; r['Stadie'] = upd[r['ID']][1] or None
+    if r['ID'] in upd: r['Kön'] = upd[r['ID']][0] or None; r['Stadie'] = upd[r['ID']][1] or None
 json.dump(d, open('doc/Dna svar.json', 'w', encoding='utf-8', newline=''), ensure_ascii=False, indent=2)
 open('data.js', 'w', encoding='utf-8').write('window.DNA_DATA=' + json.dumps(d, ensure_ascii=False, separators=(',', ':')) + ';')
 print('updated', done)
