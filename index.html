@@ -104,6 +104,12 @@
   .ind-table tr.grp th { background: #f4f5f7; border-bottom: 1px solid var(--border); padding: 6px 10px; color: var(--text); }
   .ind-table tr.grp th span { color: var(--muted); font-weight: 400; font-size: 12px; margin-left: 6px; }
   .ind-table tr.grp:hover { background: none; }
+  @media (max-width: 600px) {
+    .ind-table { font-size: 12px; }
+    .ind-table th, .ind-table td { padding: 4px 5px; }
+    .ind-table th { white-space: normal; }
+    .ind-table tr.grp th { padding: 6px 5px; }
+  }
   .chart-note { color: var(--muted); font-size: 12px; margin: 0 0 8px; }
   .plot-wrap { position: relative; }
   .plot-wrap svg { display: block; width: 100%; height: auto; }
@@ -1196,7 +1202,7 @@
             "<td>" + esc([r["Stadie"], r["Kön"]].filter(Boolean).join(" ")) + "</td></tr>";
         }).join("");
     }).join("");
-    return '<table class="ind-table"><thead><tr><th>Samlingsnummer</th><th>Lokal</th><th>Startdatum</th><th>Stadie / kön</th></tr></thead><tbody>' +
+    return '<table class="ind-table"><thead><tr><th>Nummer</th><th>Lokal</th><th>Datum</th><th>Stadie / kön</th></tr></thead><tbody>' +
       body + "</tbody></table>";
   }
 
